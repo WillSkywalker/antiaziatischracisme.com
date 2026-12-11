@@ -1,0 +1,340 @@
+{
+  "code": "vi",
+  "htmlLang": "vi",
+  "label": "Tiếng Việt",
+  "ui": {
+    "site_name": "Kho lưu trữ về phân biệt chủng tộc chống người gốc Á tại Hà Lan",
+    "site_short": "Phân biệt chủng tộc chống người gốc Á",
+    "skip": "Chuyển đến nội dung",
+    "language": "Ngôn ngữ",
+    "menu": "Mục lục",
+    "nav_cases": "Hồ sơ vụ việc",
+    "nav_standards": "Tiêu chuẩn & nguồn",
+    "nav_submit": "Gửi vụ việc",
+    "search_label": "Tìm hồ sơ",
+    "search_placeholder": "Tìm hồ sơ",
+    "latest": "Hồ sơ mới nhất",
+    "all_files": "Tất cả hồ sơ",
+    "help_title": "Cần giúp đỡ?",
+    "help_text": "Trường hợp khẩn cấp, hãy gọi <strong>112</strong>. Để trình báo hành vi phân biệt đối xử hoặc thù ghét:",
+    "help_police": "Cảnh sát (không khẩn cấp)",
+    "help_antidiscrimination": "Cơ quan chống phân biệt đối xử",
+    "help_victims": "Hỗ trợ nạn nhân",
+    "footer": "Kho lưu trữ độc lập do tình nguyện viên vận hành. Các hồ sơ tóm tắt những nguồn đã được công bố, có đường dẫn trong từng hồ sơ. Thiết kế: <a href='https://html5up.net'>HTML5 UP</a> (CC BY 3.0).",
+    "filter_search": "Tìm kiếm",
+    "filter_search_ph": "Tên, địa điểm hoặc từ khóa",
+    "filter_year": "Năm",
+    "filter_type": "Loại",
+    "all_years": "Tất cả các năm",
+    "all_types": "Tất cả các loại",
+    "showing": "Hiển thị {shown} trên {total} hồ sơ",
+    "clear": "Xóa bộ lọc",
+    "no_match": "Không có hồ sơ nào phù hợp với bộ lọc.",
+    "source_one": "1 nguồn",
+    "source_many": "{n} nguồn",
+    "date": "Ngày",
+    "place": "Địa điểm",
+    "setting": "Hiện trường",
+    "victims": "Nạn nhân",
+    "case_id": "Mã hồ sơ",
+    "established": "Những gì có thể xác minh",
+    "proceedings": "Hồ sơ cảnh sát và tòa án",
+    "responses": "Phản hồi",
+    "sources": "Nguồn",
+    "reviewed": "Nguồn được kiểm tra lần cuối ngày {date}.",
+    "correction_prompt": "Có gì sai hoặc còn thiếu?",
+    "correction_link": "Đề xuất đính chính",
+    "all_cases": "Tất cả hồ sơ",
+    "corroborated": "Đã xác nhận",
+    "motive_not_established": "Tòa án: không xác định động cơ phân biệt chủng tộc",
+    "motive_notice": "<strong>Tòa án: không xác định động cơ phân biệt chủng tộc.</strong> Tòa án kết luận ông Chen bị đâm “mà không có bất kỳ lý do nào tòa án có thể hiểu được”, và bản án không nêu động cơ phân biệt chủng tộc. Một người bạn của hai vợ chồng nói với FunX rằng kể từ một vụ cãi vã về các biện pháp phòng chống corona, những kẻ tấn công thường xuyên quấy rối gia đình và có những lời lẽ phân biệt chủng tộc. Việc đưa hồ sơ này vào không có nghĩa là khẳng định vụ tấn công có động cơ chủng tộc.",
+    "type_killing": "Giết người",
+    "type_assault": "Hành hung và đe dọa",
+    "type_intimidation-vandalism": "Đe dọa và phá hoại tài sản",
+    "country_NL": "Hà Lan",
+    "country_BE": "Bỉ",
+    "months": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+    ],
+    "date_full": "{d}/{m}/{y}",
+    "date_month": "tháng {m}/{y}",
+    "fig_nl": "Hồ sơ tại Hà Lan",
+    "fig_sources": "Nguồn được trích dẫn",
+    "notfound_title": "Không tìm thấy trang",
+    "notfound_text": "Trang này không tồn tại. Mã hồ sơ không bao giờ thay đổi, có thể đường dẫn bị gõ sai.",
+    "translation_note": "Trang này được dịch từ bản tiếng Hà Lan và tiếng Anh. Trích dẫn và tiêu đề nguồn được giữ nguyên ngôn ngữ gốc.",
+    "type_stereotyping": "Lăng mạ và định kiến rập khuôn",
+    "fig_be": "Hồ sơ tại Bỉ"
+  },
+  "index": {
+    "title": "Hồ sơ vụ việc",
+    "description": "Kho lưu trữ có dẫn nguồn về nạn phân biệt chủng tộc nhắm vào người gốc Đông Á và Đông Nam Á tại Hà Lan, từ bạo lực đến định kiến rập khuôn.",
+    "h1": "Phân biệt chủng tộc chống người gốc Á tại Hà Lan",
+    "subtitle": "Ghi chép có dẫn nguồn về bạo lực, đe dọa và định kiến rập khuôn",
+    "intro": "Kho lưu trữ này lập một hồ sơ cho mỗi vụ phân biệt chủng tộc nhắm vào người gốc Đông Á hoặc Đông Nam Á, hay người bị cho là như vậy: từ tấn công, đe dọa và sát hại đến định kiến rập khuôn của các cơ quan. Kho tập trung vào Hà Lan và bao gồm cả Bỉ và Luxembourg. Mỗi hồ sơ trình bày những gì các nguồn đã công bố có thể xác minh: ai bị ảnh hưởng, chuyện gì đã xảy ra, cảnh sát và tòa án đã làm gì, và mọi người phản ứng ra sao. Mỗi nhận định đều có nguồn.",
+    "btn_browse": "Xem hồ sơ",
+    "panels": [
+      {
+        "icon": "fa-pen",
+        "h": "Gửi vụ việc",
+        "p": "Bạn biết một vụ việc chưa có trong kho, hoặc một bản án cập nhật hồ sơ? Hãy cho chúng tôi biết, kèm nguồn.",
+        "link": "submit",
+        "btn": "Gửi vụ việc"
+      },
+      {
+        "icon": "fa-hands-helping",
+        "h": "Bạn là nạn nhân?",
+        "p": "Có thể trình báo phân biệt đối xử tại discriminatie.nl, với cảnh sát hoặc qua điện thoại. Số điện thoại có trong mục lục.",
+        "link": "help",
+        "btn": "Nơi trình báo"
+      }
+    ],
+    "cases_h": "Hồ sơ vụ việc",
+    "about_h": "Về kho lưu trữ này",
+    "why_h": "Vì sao có kho lưu trữ này",
+    "why_p": "Bạo lực nhắm vào người gốc Á tại Hà Lan hiếm khi được thống kê riêng. Các cơ quan chống phân biệt đối xử không công bố số liệu theo nguồn gốc, và các vụ việc biến mất khỏi tin tức chỉ sau vài ngày. Kho lưu trữ này giữ chúng ở một nơi, kèm nguồn, để có thể trích dẫn, theo dõi và ghi nhớ.",
+    "not_h": "Kho lưu trữ này không phải là gì",
+    "not_p": "Đây không phải là số liệu thống kê. Các hồ sơ là những vụ việc đã được báo chí đưa tin hoặc ra tòa. Phần lớn các hành vi xâm hại không bao giờ được trình báo; một năm không có hồ sơ không có nghĩa là không có chuyện gì xảy ra. Kho lưu trữ không khẳng định ai phạm tội trừ khi tòa án đã kết luận như vậy."
+  },
+  "standards": {
+    "title": "Tiêu chuẩn & nguồn",
+    "description": "Cách chọn, xác minh và mô tả vụ việc, và cách gửi vụ việc.",
+    "body": "<p>Các quy tắc sau quyết định điều gì được đưa vào kho lưu trữ và được mô tả như thế nào. Chúng được xây dựng dựa trên tiêu chuẩn biên tập của <a href='https://cn-vsjfd6ga.penstairs.ai/editorial-standards.html' rel='noopener'>Archive of Violence Against Asians in America</a>.</p><h2 id='scope'>Phạm vi</h2><p>Kho lưu trữ ghi nhận các vụ phân biệt chủng tộc nhắm vào người gốc Đông Á hoặc Đông Nam Á, hay người bị cho là như vậy, tại <strong>Hà Lan</strong>, và cả tại Bỉ và Luxembourg.</p><h3 id='categories'>Phân loại</h3><ul><li><strong>Giết người.</strong> Các vụ giết hại người gốc Á. Vụ giết người gây phản ứng lớn trong cộng đồng cũng có thể được đưa vào khi chưa có tòa án nào xác định động cơ phân biệt chủng tộc. Những hồ sơ này được gắn nhãn <em>Tòa án: không xác định động cơ phân biệt chủng tộc</em> và không khẳng định vụ tấn công có động cơ chủng tộc.</li><li><strong>Hành hung và đe dọa.</strong> Đánh, đá, xô đẩy, nhổ nước bọt, cướp và đe dọa bạo lực nhắm vào một người.</li><li><strong>Đe dọa và phá hoại tài sản.</strong> Hình vẽ bậy phân biệt chủng tộc, phá hoại nhà ở, cửa hàng hoặc tài sản, và hăm dọa nhắm vào một người hay một nhóm.</li><li><strong>Lăng mạ và định kiến rập khuôn.</strong> Lời lăng mạ, xúc phạm nhắm vào một người, và định kiến rập khuôn trong tài liệu do truyền thông hoặc các cơ quan xuất bản, phát sóng hay phân phát, như chương trình phát thanh hoặc sách giáo khoa.</li></ul><h2 id='sources'>Nguồn</h2><ul><li>Thứ tự ưu tiên: phán quyết của tòa án (<a href='https://uitspraken.rechtspraak.nl/' rel='noopener'>rechtspraak.nl</a>), tuyên bố của Viện công tố và cảnh sát, các cơ quan báo chí uy tín, sau đó là mạng xã hội và lời kể của nạn nhân, nhân chứng, gia đình và các tổ chức cộng đồng.</li><li>Mỗi câu nêu sự kiện trong hồ sơ đều có số tham chiếu đến nguồn.</li></ul><h2 id='people'>Con người</h2><ul><li>Tên nạn nhân chỉ được ghi theo cách nguồn ghi, và chỉ ghi tên riêng nếu nguồn chỉ công bố tên riêng. Tên giả do báo chí đặt sẽ được ghi chú. Tên được giữ nguyên cách viết chữ Latinh trong nguồn, không chuyển sang chữ viết khác.</li><li>Không bao giờ suy đoán nguồn gốc từ tên, ảnh hay giọng nói. Hồ sơ chỉ dùng những gì nguồn nêu.</li><li>Không nêu tên nghi phạm và người chưa thành niên bị kết án. Hồ sơ chỉ nói ai đó phạm tội khi tòa án đã kết luận như vậy; trước đó, việc bắt giữ và truy tố được ghi đúng là bắt giữ và truy tố.</li><li>Không đăng địa chỉ nhà, hình ảnh người chưa thành niên, hay tài liệu từ các phiên xử kín hoặc vụ án vị thành niên.</li></ul><h2 id='status'>Cập nhật và đính chính</h2><ul><li>Mỗi hồ sơ ghi ngày nguồn được kiểm tra lần cuối. Kết quả từ cảnh sát và tòa án được cập nhật khi công bố.</li><li>Đính chính được thực hiện công khai. Lịch sử của hồ sơ nằm trong kho mã công khai; mã hồ sơ không bao giờ thay đổi hay được dùng lại.</li><li>Nạn nhân, gia đình hoặc người đại diện có thể yêu cầu sửa, ẩn danh hoặc gỡ bỏ hồ sơ.</li><li>Bản tiếng Hà Lan và tiếng Anh là văn bản gốc. Các bản ngôn ngữ khác là bản dịch; nếu có khác biệt, văn bản tiếng Hà Lan và tiếng Anh được ưu tiên.</li></ul><h2 id='contribute'>Gửi vụ việc hoặc đính chính</h2><p>Kho lưu trữ được duy trì dưới dạng kho mã công khai trên GitHub. Hãy báo một vụ việc qua <a href='submit.html'>biểu mẫu gửi</a>, ghi rõ ngày, địa điểm, diễn biến và đường dẫn tới các nguồn đã công bố. Bạn có thể viết bằng bất kỳ ngôn ngữ nào của trang.</p><ul class='actions'><li><a href='submit.html' class='button primary'>Đề xuất vụ việc mới</a></li><li><a href='#contribute' data-repo-link='/issues/new?template=correction.md' class='button'>Đề xuất đính chính</a></li></ul><p>Nếu chính bạn bị tấn công và không muốn đăng công khai, bạn không cần dùng trang này. Hãy trình báo với cảnh sát và liên hệ các cơ quan trong mục lục. Họ có thể hỗ trợ bạn và tự lưu hồ sơ của mình.</p>"
+  },
+  "cases": {
+    "nl-den-haag-houtwijk-2023": {
+      "title": "Cafetaria Houtwijk: chủ quán You Wei Chen bị đâm chết gần nhà",
+      "place": "Houtwijk, quận Loosduinen, Den Haag",
+      "setting": "Đường phố gần nhà của hai vợ chồng, sau một cuộc đối đầu ở bãi đỗ xe siêu thị",
+      "victims": "Ông You Wei Chen, 39 tuổi, chủ quán ăn nhanh Cafetaria Houtwijk, được Hart van Nederland mô tả là người Trung Quốc. [4] Vợ ông, bà Xiao, 41 tuổi, bị thương nặng. [9]",
+      "dateNote": "",
+      "summary": "Tối 27/1/2023, ông You Wei Chen và vợ là bà Xiao bị tấn công trên đường từ quán ăn nhanh của họ ở Houtwijk về nhà. Ông Chen bị đâm và qua đời tại bệnh viện. Một thiếu nữ 15 tuổi bị kết tội ngộ sát (doodslag). Tòa án cho rằng vụ tấn công không có lý do nào có thể hiểu được, và động cơ chưa bao giờ được xác định.",
+      "events": [
+        "Từ năm 2019, hai vợ chồng kinh doanh Cafetaria Houtwijk trên phố Gerrit van der Veenlaan. [7] Tòa án xác định giữa một nhóm thanh thiếu niên và hai vợ chồng đã có mâu thuẫn từ lâu. Các bản tin truy nguyên mâu thuẫn từ thời đại dịch, trong đó có những tranh cãi về giấy chứng nhận corona. [1][3][10]",
+        "Khoảng 21 giờ thứ Sáu 27/1/2023, sau khi đóng cửa quán, hai vợ chồng cãi nhau với hai thiếu nữ ở bãi đỗ xe phía sau một siêu thị trên phố Hildo Kroplaan. Cách đó khoảng 160 mét, trên phố Dr. H.E. van Geldererf gần nhà, họ bị đánh và đá. [1][7]",
+        "Ông Chen bị đâm ba nhát vào ngực và lưng, và qua đời tại bệnh viện. Bà Xiao bị thương nặng. [2][9]",
+        "Trong vòng vài giờ, ba người chưa thành niên bị bắt: hai thiếu nữ 15 và 17 tuổi và một thiếu niên 17 tuổi. [2]"
+      ],
+      "proceedings": "Ngày 12/10/2023, tòa án quận Den Haag kết tội thiếu nữ 15 tuổi về tội ngộ sát và bạo lực công khai, tuyên phạt 12 tháng giam giữ vị thành niên cùng biện pháp điều trị bắt buộc dành cho vị thành niên (PIJ). Hai bị cáo 17 tuổi được tuyên trắng án về tội ngộ sát nhưng bị kết tội bạo lực công khai, lần lượt nhận 10 và 6 tháng giam giữ vị thành niên, cả hai kèm biện pháp PIJ. Ba người phải liên đới bồi thường hơn 96.000 euro. [1][2] Tòa án nói ông Chen bị đâm “mà không có bất kỳ lý do nào tòa án có thể hiểu được”. Động cơ không được xác định. [1][3] Dẫn lời một người bạn của hai vợ chồng, FunX đưa tin rằng kể từ một vụ cãi vã về các biện pháp phòng chống corona, những kẻ tấn công thường xuyên quấy rối gia đình và có những lời lẽ phân biệt chủng tộc, và động cơ phân biệt chủng tộc không được nêu trong bản án. [11]",
+      "response": "Cư dân mở sổ chia buồn tại trung tâm khu phố Bokkefort và đặt hoa trắng, “màu tang của cộng đồng người Hoa”, như một cư dân nói. [4] Thứ Sáu 3/2/2023, hàng trăm người tuần hành tưởng niệm trong im lặng từ Bokkefort đến quán, mang theo hoa trắng và đèn lồng; các chính trị gia địa phương cũng tham gia. [5][6] Bà Xiao rơi vào cảnh khó khăn tài chính: bà nhận khoản trợ cấp một lần 5.000 euro từ Quỹ bồi thường nạn nhân tội phạm bạo lực và được khuyên bán quán để đủ điều kiện nhận trợ cấp xã hội. Chính quyền thành phố cho biết sẽ xem xét hoàn cảnh của bà. [8] Chiến dịch GoFundMe do hai chị em Femke và Petra khởi xướng quyên góp được hơn 109.000 euro. [9] Ngày 24/1/2024, Cafetaria Houtwijk mở cửa trở lại, do bà Xiao một mình điều hành. [10]"
+    },
+    "nl-tilburg-2020": {
+      "title": "Tilburg: nữ sinh viên bị tấn công trong thang máy sau khi yêu cầu nhóm thanh niên ngừng hát bài “corona”",
+      "place": "Tilburg, tỉnh Bắc Brabant",
+      "setting": "Thang máy khu nhà ở sinh viên",
+      "victims": "Cindy (tên riêng đã được công bố), 24 tuổi, sinh viên Đại học Tilburg, được các nguồn mô tả là người Hà Lan gốc Hoa.",
+      "dateNote": "Các bản tin ngày 24/2/2020 cho biết vụ tấn công xảy ra vào đêm thứ Bảy trước đó, khoảng 23 giờ 30.",
+      "summary": "Một nữ sinh viên 24 tuổi người Hà Lan gốc Hoa yêu cầu một nhóm thanh niên trong thang máy khu nhà ở sinh viên ngừng hát một bài hát lễ hội chế giễu người Trung Quốc và virus corona. Cô bị xô đẩy, bị đe dọa bằng dao, bị chấn động não và nhiều vết cắt.",
+      "events": [
+        "Khoảng 23 giờ 30 thứ Bảy 22/2/2020, trong dịp lễ hội hóa trang, bốn hoặc năm thanh niên bước vào thang máy của khu nhà ở sinh viên Intermezzo ở Tilburg. [2]",
+        "Họ hát “Voorkomen is beter dan Chinezen”, bài hát Radio 10 đã phát đầu tháng đó. Khi cô yêu cầu họ dừng lại, họ xô cô. [1][2][3]",
+        "Theo Univers, nhóm thanh niên rút dao và nói sẽ “tiêu diệt virus corona”. [2] Theo lời trích của NL Times, cô nói với RTL Nieuws rằng mình bị chấn động não và có vết cắt ở ngực và bụng. [1]",
+        "Sau đó cô nói không còn cảm thấy an toàn trong khu nhà. [2]"
+      ],
+      "proceedings": "Cảnh sát xác nhận đã tiếp nhận trình báo về hành hung và đe dọa, điều tra quanh khu vực và tìm camera an ninh. Trong các nguồn đã kiểm tra, không có tin về bắt giữ, truy tố hay bản án. [1][2]",
+      "response": "Cư dân chia sẻ lời kêu gọi nhân chứng trong nhóm Facebook của khu nhà, và theo Univers, cô nhận được “rất nhiều sự ủng hộ”. Vụ tấn công được nhắc đến rộng rãi trong cuộc tranh luận về bài hát của Radio 10. [2]"
+    },
+    "nl-rotterdam-2020": {
+      "title": "Rotterdam: hai phụ nữ bị đánh và mất điện thoại giữa những lời chế giễu “virus corona”",
+      "place": "Rotterdam, tỉnh Nam Holland",
+      "setting": "Đường phố gần Diergaardesingel",
+      "victims": "Hai phụ nữ gốc Hoa, được Hart van Nederland đặt tên giả là Lisa và Shay.",
+      "dateNote": "Nguồn được công bố ngày 10/2/2020 không nêu ngày chính xác.",
+      "summary": "Một nhóm thanh thiếu niên gần Diergaardesingel la hét “virus corona” và giả tiếng ho với hai phụ nữ gốc Hoa. Khi một người quay phim, cả nhóm lao vào tấn công: cả hai bị đánh và mất điện thoại. Cảnh sát bắt giữ một số thanh thiếu niên.",
+      "events": [
+        "Đầu tháng 2/2020, gần Diergaardesingel ở Rotterdam, một nhóm thanh thiếu niên la hét “virus corona” với hai phụ nữ gốc Hoa và giả tiếng ho. [1]",
+        "Khi Shay quay phim, một người trong nhóm đòi cô xóa đoạn phim. Shay bị giật tóc; Lisa bị đánh vào gáy và hàm, cả hai đều mất điện thoại. Hai phụ nữ đi ngang qua đã can thiệp. [1]"
+      ],
+      "proceedings": "Cảnh sát đến nhanh chóng và bắt giữ một số thanh thiếu niên. Trong các nguồn đã kiểm tra, không có tin về truy tố hay bản án. [1]",
+      "response": "Vụ hành hung được đưa tin cùng lúc với sự ra đời của bản kiến nghị “Chúng tôi không phải là virus”. [1]"
+    },
+    "nl-wageningen-2020": {
+      "title": "Wageningen: hình vẽ bậy bài Hoa và chất thải trong tòa nhà sinh viên",
+      "place": "Wageningen, tỉnh Gelderland",
+      "setting": "Tòa nhà ở sinh viên trên phố Bornsesteeg",
+      "victims": "Các sinh viên Trung Quốc sống trong tòa nhà. Không ai được nêu tên.",
+      "dateNote": "DutchNews (10/2/2020) cho biết hành vi phá hoại diễn ra vào cuối tuần trước đó, 8–9/2.",
+      "summary": "Các khẩu hiệu phân biệt chủng tộc như “Die Chinese” và “Chinese corona” bị viết trong một tòa nhà ở sinh viên tại Wageningen, chất thải bị bôi trong thang máy và lá cờ Trung Quốc bị giật khỏi cửa phòng một sinh viên. Cảnh sát mở cuộc điều tra.",
+      "events": [
+        "Cuối tuần 8–9/2/2020, các khẩu hiệu như “Die Chinese” và “Chinese corona” bị viết trong một tòa nhà ở sinh viên trên phố Bornsesteeg. Trong thang máy có chất thải, trên sàn có nước tiểu, và lá cờ Trung Quốc bị giật khỏi cửa phòng một sinh viên. [1][2]"
+      ],
+      "proceedings": "Cảnh sát điều tra và kêu gọi cung cấp thông tin. Trong các nguồn đã kiểm tra, không có tin về nghi phạm. [1]",
+      "response": "Thị trưởng Wageningen, Đại học và Nghiên cứu Wageningen cùng chủ nhà Idealis ra tuyên bố chung lên án các khẩu hiệu. Hart van Nederland đưa tin về vụ việc khi bản kiến nghị “Chúng tôi không phải là virus” ra đời. [2]"
+    },
+    "be-brussels-fonsny-2020": {
+      "title": "Brussels: một người đàn ông bị đánh trên đại lộ Fonsny sau khi bị cho là “nguyên nhân” của virus corona",
+      "place": "Saint-Gilles / Sint-Gillis, Brussels",
+      "setting": "Đại lộ Fonsny gần ga Brussels-Midi",
+      "victims": "Một người đàn ông 24 tuổi, được Viện công tố Brussels và báo chí mô tả là người gốc (Đông) Á. Ông không được nêu tên.",
+      "dateNote": "Các nguồn ngày 11/3/2020 cho biết vụ tấn công xảy ra vào tối thứ Bảy trước đó.",
+      "summary": "Khoảng 23 giờ một tối thứ Bảy đầu tháng 3/2020, gần ga Brussels-Midi, một người đàn ông 22 tuổi chửi bới một người gốc Á 24 tuổi, gọi anh là nguyên nhân của virus corona ở Bỉ và đấm vào mặt anh nhiều lần. Nghi phạm bị bắt và sau đó được thẩm phán điều tra trả tự do.",
+      "events": [
+        "Khoảng 23 giờ thứ Bảy 7/3/2020, cảnh sát được gọi đến một vụ ẩu đả trên đại lộ Fonsny, gần ga Brussels-Midi. [1][2]",
+        "Theo các nhân chứng, một người đàn ông 22 tuổi trước tiên chửi bới nạn nhân, gọi anh là “nguyên nhân” của virus corona, rồi đấm vào mặt anh nhiều lần. Lời khai của nạn nhân xác nhận điều này và anh đã nhận diện kẻ tấn công. [1][2]",
+        "VRT đưa tin kẻ tấn công vung dao, còn nạn nhân cầm một chai vỡ. [1]"
+      ],
+      "proceedings": "Người đàn ông 22 tuổi bị bắt, bị chuyển cho Viện công tố Brussels và bị thẩm phán điều tra thẩm vấn, rồi được trả tự do. Trong các nguồn đã kiểm tra, không có tin về truy tố, xét xử hay bản án. [1][2]",
+      "response": "Vụ tấn công được đưa tin cùng với các vụ quấy rối khác liên quan đến corona nhắm vào người Bỉ gốc Á ở Brussels trong cùng những tuần đó."
+    },
+    "be-brussels-schaerbeek-2020": {
+      "title": "Brussels: một phụ nữ bị gọi là “virus corona”, bị đe dọa và bị nhổ nước bọt tại trạm xe buýt",
+      "place": "Schaerbeek / Schaarbeek, Brussels",
+      "setting": "Trạm xe buýt và xe buýt nội thành",
+      "victims": "Một phụ nữ trẻ gốc Hoa đã sống ở Brussels cả đời. Báo chí không nêu tên cô.",
+      "dateNote": "La Libre cho biết sự việc xảy ra vào tối Chủ nhật trước bài báo ngày 4/3/2020.",
+      "summary": "Một nhóm thanh thiếu niên tại trạm xe buýt ở Schaerbeek la hét “virus corona” với một phụ nữ người Bỉ gốc Hoa, theo cô lên xe buýt, dọa đánh cô và giật điện thoại, rồi nhổ nước bọt vào cô. Cô đã trình báo về hành vi lăng mạ, phân biệt đối xử và đe dọa.",
+      "events": [
+        "Tối Chủ nhật 1/3/2020, khoảng năm thiếu niên tại một trạm xe buýt gọi một phụ nữ gốc Hoa là “virus corona”. [1][2]",
+        "Họ theo cô lên xe buýt, dọa đánh cô và giật điện thoại của cô. Khi xuống xe, cô bị nhổ nước bọt. [1][2]",
+        "Cô kể với La Libre rằng vài ngày trước đó, mẹ cô bị người ta làm cử chỉ cắt cổ vì bà là người châu Á. [1]"
+      ],
+      "proceedings": "Cô trình báo về hành vi phân biệt đối xử, đe dọa bạo lực và lăng mạ. Khu cảnh sát Brussels-Bắc cho biết sẽ liên hệ với cô để mở cuộc điều tra. Trong các nguồn đã kiểm tra, không có tin về kết quả. [1][2]",
+      "response": "Cô kể lại trải nghiệm trên Facebook và được chia sẻ rộng rãi. Cô nói với The Brussels Times rằng virus corona đang bị dùng làm cái cớ để tấn công một bộ phận dân cư dựa trên nguồn gốc của họ. [2]"
+    },
+    "nl-amsterdam-750-book-2025": {
+      "title": "Sách thiếu nhi kỷ niệm 750 năm Amsterdam viết rằng du khách Trung Quốc chặn đường xe đạp",
+      "place": "Amsterdam, Noord-Holland",
+      "setting": "Trò chơi bàn cờ “Amsterdam Duivenbord” trong sách thiếu nhi “Mijn 750-jarige stad”, phát cho các trường tiểu học",
+      "victims": "Không có cá nhân cụ thể nào bị nhắm đến. Người Hoa và người gốc Á khác ở Amsterdam cho biết họ bị tổn thương. Hơn 30.000 học sinh tiểu học đã nhận cuốn sách. [1][3]",
+      "dateNote": "Ngày của các bài báo đầu tiên. Các nguồn đã xem không cho biết sách được phát khi nào.",
+      "summary": "Một cuốn sách miễn phí nhân dịp Amsterdam tròn 750 năm, phát cho hơn 30.000 học sinh tiểu học, có một ô cờ ghi “Ni Hao! Du khách Trung Quốc đang chặn đường xe đạp.” Các nhóm người Hà Lan gốc Hoa gọi đó là định kiến phân biệt chủng tộc. Nhà xuất bản đã xin lỗi, và thị trưởng Halsema gọi đoạn văn là đáng tiếc và khó chịu.",
+      "events": [
+        "Cuốn “Mijn 750-jarige stad” do nhà xuất bản Pavlov thực hiện cùng thành phố và các trường học, phát cho hơn 30.000 học sinh tiểu học, có trò chơi bàn cờ “Amsterdam Duivenbord”, một biến thể của trò cờ ngỗng. Ô số 42 ghi: “Ni Hao! Chinese toeristen blokkeren het fietspad. Om ze te ontwijken ga je terug naar vakje 39.” (“Ni Hao! Du khách Trung Quốc đang chặn đường xe đạp. Để tránh họ, hãy lùi về ô 39.”) [1][2]",
+        "Ngày 31 tháng 5 năm 2025, các thành viên cộng đồng người Hoa gửi thư cho thị trưởng Femke Halsema, hỏi vì sao có đoạn văn này, yêu cầu xin lỗi công khai và in lại bản đã sửa. Một số người liên hệ con số 39 với một câu đùa năm 2013 trên chương trình Holland’s Got Talent (“Nummer 39 met rijst?”); nhà xuất bản gọi đó là “sự trùng hợp cực kỳ ngẫu nhiên”. [1]",
+        "Hui-Hui Pan, người sáng lập Pan Asian Collective, gọi đó là “phân biệt chủng tộc phiên bản thiếu nhi, do chính thành phố phân phát”. Lãnh đạo đảng Denk, Sheher Khan, đã gửi chất vấn chính thức tới chính quyền thành phố. [2]",
+        "Ngày 5 tháng 6 năm 2025, các thành viên cộng đồng người Hoa biểu tình trước Stopera, tòa thị chính Amsterdam. Sau đó Halsema đã nói chuyện với một số người. [3]"
+      ],
+      "proceedings": "Không phải vụ án hình sự. Không có thông tin về sự can thiệp của cảnh sát hay tòa án. [1][2][3]",
+      "response": "Nhà xuất bản Pavlov đã xin lỗi. Đồng sở hữu Michiel Haans nói nếu có thể làm lại, họ sẽ chỉ viết “du khách”. Halsema gọi đoạn văn là đáng tiếc và khó chịu, và nói sách thiếu nhi phải khiến mọi trẻ em ở Amsterdam cảm thấy dễ chịu và an toàn, “và lần này điều đó đã không thành công”. Một người biểu tình nói họ đã nhận được lời xin lỗi, nhưng không phải lời xin lỗi thừa nhận đây là phát ngôn phân biệt chủng tộc. [1][2][3]"
+    },
+    "nl-den-haag-bike-2020": {
+      "title": "Den Haag: người đàn ông trên xe tay ga hét “Chinese” và định đấm một phụ nữ Hàn Quốc đi xe đạp",
+      "place": "Den Haag, Zuid-Holland",
+      "setting": "Một con phố vắng trên đường từ lớp học nhảy về nhà, sau 10 giờ tối",
+      "victims": "Jiye Seong-Yu, 29 tuổi, phiên dịch viên người Hàn Quốc sống ở Den Haag. [1][2]",
+      "dateNote": "Các bài báo ngày 4 tháng 3 năm 2020 nói “thứ Hai”, vì vậy nhiều khả năng là ngày 2 tháng 3 năm 2020.",
+      "summary": "Jiye Seong-Yu đang đạp xe một mình về nhà sau 10 giờ tối thì hai người đàn ông trên xe tay ga hét “Chinese” và người ngồi sau định đấm cô. Cô né tránh, suýt ngã, và hai người lái xe bỏ đi. Cô đã trình báo cảnh sát trực tuyến.",
+      "events": [
+        "Sau 10 giờ tối, khi Jiye Seong-Yu đạp xe một mình từ lớp học nhảy về nhà trên một con phố không có ai, hai người đàn ông trên xe tay ga tiến lại gần và hét “Chinese”. [1][2][3]",
+        "Người ngồi sau định đấm cô. Cô bẻ lái né tránh và suýt ngã; hai người lái xe bỏ đi. [1][2][3]",
+        "Cô nói với BuzzFeed News rằng cô muốn cùng những người bạn Hàn Quốc ở Hà Lan lập một tổ chức nâng cao nhận thức về nạn phân biệt chủng tộc chống người gốc Á. [1][2]"
+      ],
+      "proceedings": "Cô đã trình báo trực tuyến. Cảnh sát nói họ không thể làm được nhiều trừ khi có thêm nhiều người trình báo các vụ việc tương tự. Các nguồn đã xem không cho biết có ai bị bắt. [1][2]",
+      "response": "Không có phản ứng chính thức nào về vụ việc được ghi nhận. BuzzFeed News đưa tin vụ này như một phần của làn sóng tấn công liên quan đến virus corona nhắm vào những người có ngoại hình Đông Á ở châu Âu. [1]"
+    },
+    "nl-zaandam-jagersplas-2020": {
+      "title": "Zaandam, hồ Jagersplas: thiếu niên 16 tuổi bị lăng mạ vì gốc Á và bị đá vào đầu",
+      "place": "Zaandam, Noord-Holland",
+      "setting": "Hồ giải trí Jagersplas, vào một buổi chiều Chủ nhật cùng bạn bè",
+      "victims": "Một thiếu niên 16 tuổi có cha mẹ sinh ra ở Hàn Quốc, chỉ được gọi là Y. NH Nieuws dùng tên giả Yanii. [1][2]",
+      "summary": "Ngày 21 tháng 6 năm 2020, một thiếu niên 16 tuổi có cha mẹ người Hàn Quốc đang chơi bài với bạn bè ở hồ Jagersplas thì một nhóm thiếu niên gọi cậu là “kankerchino” và “coronachinees”. Nhóm đông dần lên khoảng hai mươi người, và cậu bị đá vào mặt. Một thiếu niên 16 tuổi bị bắt. Công tố xác định nghi phạm này không hề hét những lời lăng mạ, và đề nghị 60 giờ lao động công ích vì tội cố ý gây thương tích nghiêm trọng không thành.",
+      "events": [
+        "Y. đang chơi bài cùng bạn bè ở hồ Jagersplas thì ba thiếu niên lạ mặt gọi cậu là “kankerchino” và gọi bạn cậu là “kankervriend”. Họ quay lại cùng nhiều người hơn, rồi sau đó khoảng hai mươi người, hét “coronachinees”. [1][2]",
+        "Cậu bị bắt phải nói “sorry baas” (xin lỗi đại ca). Cậu từ chối và chỉ nói “sorry”. Sau đó cậu bị đá mạnh vào mặt. Một thiếu niên 13 tuổi quay lại cảnh này, và video được chia sẻ rộng rãi trên mạng xã hội. [1][4]",
+        "Mẹ cậu nói với The Korea Herald rằng cậu bị bầm trên mặt và “rõ ràng họ nhắm vào con tôi vì nó là người châu Á”. [3]"
+      ],
+      "proceedings": "Y. đã trình báo cảnh sát với sự hỗ trợ của Asian Raisins. [2] Ngày 4 tháng 7 năm 2020, cảnh sát bắt một thiếu niên 16 tuổi ở Zaandam vì nghi ngờ cố ý giết người không thành. Ngày 6 tháng 7, thẩm phán điều tra cho phép cậu ta được tại ngoại có điều kiện trong khi chờ kết quả điều tra. Thiếu niên 13 tuổi quay video cũng bị lấy lời khai. [4] Tại phiên xử kín dành cho người chưa thành niên ngày 19 tháng 1 năm 2021, công tố truy tố cậu ta tội cố ý gây thương tích nghiêm trọng không thành và đề nghị 60 giờ lao động công ích. Theo công tố, những người hét lời lăng mạ chưa bao giờ được xác định danh tính và nghi phạm không nói những lời đó, nên cú đá không mang yếu tố phân biệt chủng tộc. Các nguồn đã xem không cho biết phán quyết. [5]",
+      "response": "Đại sứ quán Hàn Quốc tại Hà Lan đề nghị cảnh sát địa phương và Bộ Ngoại giao Hà Lan có biện pháp thích hợp. [3] Asian Raisins kêu gọi các nạn nhân của nạn phân biệt chủng tộc chống người gốc Á trình báo: “Er is nu een generatie die er genoeg van heeft.” (“Giờ đây có cả một thế hệ đã chịu đựng đủ rồi.”) [2]",
+      "note": "<strong>Công tố: cú đá không mang yếu tố phân biệt chủng tộc.</strong> Viện công tố kết luận thiếu niên bị truy tố vì cú đá không hét những lời lăng mạ, và những người đã hét chưa bao giờ được xác định danh tính. Hồ sơ này được đưa vào vì các nguồn ghi nhận Y. đã bị lăng mạ vì gốc Á trước khi bị đá.",
+      "dateNote": ""
+    },
+    "nl-radio10-song-2020": {
+      "title": "Radio 10 phát bài hát “Voorkomen is beter dan Chinezen”",
+      "place": "Hà Lan, đài phát thanh toàn quốc",
+      "setting": "Một chương trình đêm muộn trên đài toàn quốc Radio 10",
+      "victims": "Không có cá nhân cụ thể nào bị nhắm đến. 57 tổ chức người Hà Lan gốc Hoa gọi bài hát là phân biệt đối xử và kích động thù hận. [1]",
+      "dateNote": "Ngày theo Viện công tố. Một bài báo nói bài hát được phát vào thứ Sáu.",
+      "summary": "Ngày 6 tháng 2 năm 2020, một DJ của Radio 10 phát một bài hát lễ hội do nhân vật hư cấu của chính anh ta thể hiện, tên là “Voorkomen is beter dan Chinezen” (“Phòng còn hơn người Hoa”, chơi chữ từ câu “phòng bệnh hơn chữa bệnh”). DJ và đài đã xin lỗi. Năm người nộp đơn tố cáo hình sự. Công tố quyết định không truy tố vì coi bài hát là châm biếm, và tháng 3 năm 2021 Tòa phúc thẩm Amsterdam quyết định không truy tố DJ.",
+      "events": [
+        "Ngày 6 tháng 2 năm 2020, bài hát được phát trên Radio 10. Người hát là “Rotterdamse Toon”, một nhân vật hư cấu của DJ chuyên bình luận thời sự theo lối châm biếm. Lời bài hát có những câu như “stink-Chinezen”, “Vreet geen Chinees, dan heb je niets te vrezen, want voorkomen is beter dan Chinezen”. [1][5]",
+        "DJ xin lỗi vào ngày hôm sau. Radio 10 xin lỗi đại diện cộng đồng và gỡ video bài hát khỏi trang web. [1]",
+        "Trong một tuyên bố chung, 57 tổ chức người Hà Lan gốc Hoa gọi bài hát là phân biệt đối xử và kích động thù hận. Trung tâm tiếp nhận phản ánh phân biệt đối xử vùng Amsterdam gọi nó là “smakeloos” (vô duyên). Bài hát là nguyên nhân dẫn đến kiến nghị “Wij zijn geen virussen” (“Chúng tôi không phải virus”), thu được khoảng 50.000 chữ ký chỉ trong vài ngày. [1][2][3]"
+      ],
+      "proceedings": "Năm người tố cáo hình sự DJ và Radio 10, và cảnh sát cùng các cơ quan chống phân biệt đối xử nhận được hàng trăm phản ánh. [4][5] Ngày 4 tháng 6 năm 2020, Viện công tố quyết định không truy tố. Viện công tố cho rằng bài hát cần được hiểu là châm biếm, nằm trong phạm vi biểu đạt nghệ thuật và không xúc phạm một cách không cần thiết, đồng thời có xét đến lời xin lỗi của DJ. [5] Quyết định này bị khiếu nại lên Tòa phúc thẩm Amsterdam, và tháng 3 năm 2021 tòa quyết định không truy tố DJ về tội xúc phạm nhóm hay kích động phân biệt đối xử. [6]",
+      "response": "DJ cũng đã nói chuyện với các thành viên cộng đồng người Hoa. Viện công tố cho biết họ nhận thức được bài hát đã tác động lớn đến cộng đồng người Hoa. [5]"
+    },
+    "nl-amsterdam-bike-2020": {
+      "title": "Phụ nữ trẻ ở Amsterdam bị xô ngã khỏi xe đạp và bị nói “người Hoa nào cũng có corona”",
+      "place": "Amsterdam, Noord-Holland",
+      "setting": "Khi đang đạp xe",
+      "victims": "Một phụ nữ trẻ, được mô tả là người Hoa. Tên không được công bố. [1]",
+      "dateNote": "Được đưa tin ngày 12 tháng 3 năm 2020. Nguồn không cho biết ngày xảy ra.",
+      "summary": "Nederlands Dagblad đưa tin một phụ nữ trẻ ở Amsterdam bị xô ngã khỏi xe đạp vì cô là người Hoa, và bị nói rằng “alle Chinezen corona hebben” (người Hoa nào cũng có corona). Không có thêm chi tiết nào được công bố.",
+      "events": [
+        "Một phụ nữ trẻ ở Amsterdam bị xô ngã khỏi xe đạp vì cô là người Hoa và bị nói rằng “alle Chinezen corona hebben”. [1]"
+      ],
+      "proceedings": "Nguồn không cho biết cảnh sát có vào cuộc hay không. [1]",
+      "response": ""
+    },
+    "nl-den-haag-delft-train-2020": {
+      "title": "Phụ nữ trên tàu từ Den Haag đi Delft bị nói “lũ khỉ vàng các người chẳng biết vệ sinh là gì”",
+      "place": "Den Haag – Delft, Zuid-Holland",
+      "setting": "Trên tàu giữa Den Haag và Delft",
+      "victims": "Một phụ nữ được nguồn tin liệt vào số những người gốc Á bị nhắm đến kể từ khi dịch corona bùng phát. Tên không được công bố. [1]",
+      "dateNote": "Được đưa tin ngày 12 tháng 3 năm 2020. Nguồn không cho biết ngày xảy ra.",
+      "summary": "Trên tàu từ Den Haag đi Delft, một phụ nữ ho khi một người đàn ông duỗi chân ra, và bị nói rằng “jullie gele apen geen idee van hygiëne hebben” (lũ khỉ vàng các người chẳng biết vệ sinh là gì).",
+      "events": [
+        "Trên tàu từ Den Haag đi Delft, một phụ nữ ho khi một người đàn ông duỗi chân ra. Cô bị nói rằng “jullie gele apen geen idee van hygiëne hebben”. [1]"
+      ],
+      "proceedings": "Nguồn không cho biết có trình báo hay không. [1]",
+      "response": ""
+    },
+    "nl-maastricht-carnival-2020": {
+      "title": "Sinh viên ở Maastricht bị đám đông lễ hội gọi là “corona”",
+      "place": "Maastricht, Limburg",
+      "setting": "Khi đi ngang qua đám đông lễ hội carnival",
+      "victims": "Một sinh viên có gốc gác châu Á. Tên không được công bố. [1]",
+      "dateNote": "Được đưa tin ngày 12 tháng 3 năm 2020. Lễ hội carnival năm 2020 diễn ra từ 22 đến 25 tháng 2; nguồn không cho biết ngày chính xác.",
+      "summary": "Một sinh viên có gốc gác châu Á bị gọi là “corona” khi đi ngang qua đám đông lễ hội carnival ở Maastricht, sau đó cả đám đông cùng phá lên cười.",
+      "events": [
+        "Khi đi ngang qua đám đông lễ hội carnival ở Maastricht, một sinh viên có gốc gác châu Á bị gọi là “corona”. Cả đám đông phá lên cười. [1]"
+      ],
+      "proceedings": "Nguồn không cho biết cảnh sát có vào cuộc hay không. [1]",
+      "response": ""
+    }
+  },
+  "submit": {
+    "title": "Gửi vụ việc",
+    "description": "Báo cho kho lưu trữ về một vụ tấn công người gốc Á tại Hà Lan.",
+    "intro": "Dùng biểu mẫu này để báo về một vụ việc chưa có trong kho lưu trữ, hoặc chia sẻ tin tức và bản án. Tình nguyện viên sẽ đối chiếu mọi nội dung gửi đến với tiêu chuẩn trước khi đăng. Nội dung bạn gửi không tự động xuất hiện trên trang.",
+    "privacy": "<strong>Vui lòng đọc trước khi viết.</strong> Nội dung gửi được đăng thành issue công khai trên GitHub. Không ghi địa chỉ nhà, số điện thoại, tên nghi phạm hay bất cứ điều gì có thể nhận diện người chưa thành niên. Chỉ ghi tên nạn nhân theo cách các nguồn đã công bố ghi. Nếu chính bạn bị tấn công và muốn giữ kín, hãy trình báo với cảnh sát hoặc discriminatie.nl. Bạn không cần dùng biểu mẫu này.",
+    "f_date": "Ngày xảy ra",
+    "f_date_help": "Càng chính xác càng tốt. Nếu chỉ biết tháng, hãy chọn một ngày bất kỳ và ghi chú bên dưới.",
+    "f_country": "Quốc gia",
+    "country_LU": "Luxembourg",
+    "f_place": "Địa điểm",
+    "f_place_ph": "Thành phố hoặc thị trấn, và nơi xảy ra (đường phố, xe điện, cửa hàng …)",
+    "f_type": "Loại vụ việc",
+    "type_other": "Khác / không chắc",
+    "f_summary": "Chuyện gì đã xảy ra",
+    "f_summary_help": "Tường thuật ngắn gọn, đúng sự thật: chuyện gì xảy ra, theo thứ tự nào. Hãy viết điều các nguồn nói, không phải suy đoán của bạn.",
+    "f_victims": "Ai bị hại",
+    "f_victims_help": "Các nguồn mô tả nạn nhân thế nào: tuổi, và nguồn gốc chỉ khi nguồn có nêu.",
+    "f_origin": "Các nguồn có liên hệ vụ việc với nguồn gốc của nạn nhân không?",
+    "origin_yes": "Có: lời lẽ xúc phạm, phát ngôn, hoặc được xử lý như phân biệt đối xử",
+    "origin_unknown": "Không / không rõ",
+    "f_proceedings": "Cảnh sát và tòa án",
+    "f_proceedings_help": "Bắt giữ, truy tố, bản án, nếu biết.",
+    "f_sources": "Nguồn",
+    "f_sources_help": "Đường dẫn tới các nguồn, mỗi dòng một đường dẫn: bài báo, phán quyết, tuyên bố hoặc bài đăng mạng xã hội.",
+    "f_consent": "Tôi đã đọc tiêu chuẩn và nội dung gửi không có địa chỉ, tên nghi phạm hay thông tin nhận diện người chưa thành niên.",
+    "btn_github": "Tiếp tục trên GitHub",
+    "btn_copy": "Sao chép thành văn bản",
+    "btn_email": "Gửi qua email",
+    "copied": "Đã sao chép. Bạn có thể dán vào email hoặc tin nhắn.",
+    "err_required": "Vui lòng điền ngày, địa điểm, chuyện gì đã xảy ra, ít nhất một nguồn, và đánh dấu ô xác nhận.",
+    "after_h": "Điều gì xảy ra tiếp theo",
+    "after_p": "Nút “Tiếp tục trên GitHub” mở một issue đã điền sẵn; bạn cần tài khoản GitHub miễn phí để đăng. Tình nguyện viên sẽ xem xét, có thể đặt câu hỏi tại đó, và kiểm tra nguồn. Nội dung được chấp thuận sẽ thành bản nháp hồ sơ, được biên tập và dịch trước khi đăng. Không có tài khoản GitHub? Hãy sao chép văn bản và gửi cho người quản lý."
+  }
+}

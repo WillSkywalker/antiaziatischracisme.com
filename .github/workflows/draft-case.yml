@@ -1,0 +1,54 @@
+# When a maintainer adds the label "approved" to a "New case" issue, draft the case
+# into src/ and open a pull request. Nothing is published until that PR is merged.
+#
+# Repository settings needed once: Settings → Actions → General →
+# "Allow GitHub Actions to create and approve pull requests".
+name: Draft case from approved issue
+
+on:
+  issues:
+    types: [labeled]
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  draft:
+    if: github.event.label.name == 'approved' && contains(github.event.issue.labels.*.name, 'new-case')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draft case from the issue form
+        id: draft
+        env:
+          # Passed through the environment, never interpolated into the script.
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: python3 src/issue_to_case.py
+
+      - name: Build the site
+        run: python3 src/build.py
+
+      - uses: peter-evans/create-pull-request@v6
+        with:
+          branch: case/issue-${{ github.event.issue.number }}
+          commit-message: "Draft case ${{ steps.draft.outputs.case_id }} from #${{ github.event.issue.number }}"
+          title: "Draft case ${{ steps.draft.outputs.case_id }} (from #${{ github.event.issue.number }})"
+          labels: new-case
+          body: |
+            Drafted automatically from #${{ github.event.issue.number }}. **Do not merge as is.** Before merging:
+
+            - [ ] Check every source and rename the source entries in `src/data/cases.json` to "Outlet · Headline · DD-MM-YYYY"
+            - [ ] Confirm `motive` (`origin-link`, or `not-established` when a court found no racist motive); add a `note` to the case text if the prosecution or court disputes the link
+            - [ ] Rewrite the title, setting and events in `src/i18n/en.json` and `src/i18n/nl.json`, with `[n]` source references
+            - [ ] Remove anything that breaks the standards (addresses, suspects' names, minors)
+            - [ ] Add translations for zh-Hans, zh-Hant, ja, ko and vi (until then those editions show English)
+            - [ ] Run `python3 src/build.py`
+
+            Closes #${{ github.event.issue.number }}

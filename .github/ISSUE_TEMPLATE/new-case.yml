@@ -1,0 +1,78 @@
+name: New case
+description: Propose an incident for the archive. The submission form on the website fills this in for you.
+title: "New case: "
+labels: ["new-case"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue is **public**. Do not include home addresses, phone numbers, the names of suspects, or details that identify minors.
+        Name victims only as published sources name them. A maintainer reviews every submission; adding the `approved` label drafts a case file as a pull request.
+  - type: input
+    id: date
+    attributes:
+      label: Date
+      description: Date of the incident (YYYY-MM-DD). Mention it below if only the month is known.
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+      description: NL, BE or LU
+      value: NL
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Place
+      description: City or town, and the setting (street, tram, shop …)
+    validations:
+      required: true
+  - type: input
+    id: type
+    attributes:
+      label: Type
+      description: "killing, assault, intimidation-vandalism, stereotyping or other"
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened
+      description: Short and factual. What the sources say, not what you think.
+    validations:
+      required: true
+  - type: textarea
+    id: victims
+    attributes:
+      label: Victims
+      description: How the sources describe the victim(s). Origin only if a source states it.
+  - type: input
+    id: origin
+    attributes:
+      label: Link to origin
+      description: "origin-link if the sources record slurs, statements or a discrimination charge; otherwise unknown"
+  - type: textarea
+    id: proceedings
+    attributes:
+      label: Police and court
+      description: Arrests, charges, rulings, if known.
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to published sources, one per line. News reports, court rulings, statements or social media posts.
+    validations:
+      required: true
+  - type: input
+    id: language
+    attributes:
+      label: Language of submission
+      description: nl, en, zh-Hans, zh-Hant, ja, ko or vi
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have read the standards, and this submission contains no addresses, suspects' names or identifying details of minors.
+          required: true

@@ -1,0 +1,296 @@
+[
+  {
+    "id": "nl-den-haag-houtwijk-2023",
+    "date": "2023-01-27",
+    "country": "NL",
+    "type": "killing",
+    "motive": "not-established",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "Omroep West · Snackbarhouder Chen werd 'zonder enige begrijpelijke aanleiding' doodgestoken · 12-10-2023",
+        "url": "https://www.omroepwest.nl/nieuws/4766018/snackbarhouder-chen-werd-zonder-enige-begrijpelijke-aanleiding-doodgestoken"
+      },
+      {
+        "name": "NL Times · Three teenagers convicted in fatal stabbing of snack bar owner in The Hague · 12-10-2023",
+        "url": "https://nltimes.nl/2023/10/12/three-teenagers-convicted-fatal-stabbing-snack-bar-owner-hague"
+      },
+      {
+        "name": "DutchNews.nl · Girl, 15, jailed for stabbing The Hague snack bar owner to death · 12-10-2023",
+        "url": "https://www.dutchnews.nl/2023/10/girl-15-jailed-for-stabbing-the-hague-snack-bar-owner-to-death/"
+      },
+      {
+        "name": "Hart van Nederland · Buurtbewoners tekenen condoleance voor doodgestoken snackbareigenaar Chen · 31-01-2023",
+        "url": "https://www.hartvannederland.nl/112/artikelen/buurtbewoners-tekenen-condoleance-voor-doodgestoken-snackbareigenaar-chen"
+      },
+      {
+        "name": "Frituurwereld · Honderden in stille tocht voor vermoorde snackbarhouder · 06-02-2023",
+        "url": "https://www.frituurwereld.nl/honderden-in-stille-tocht-voor-vermoorde-snackbarhouder/"
+      },
+      {
+        "name": "NOS · Honderden mensen herdenken doodgestoken Haagse snackbareigenaar Wei Chen · 03-02-2023",
+        "url": "https://nos.nl/l/2462395"
+      },
+      {
+        "name": "Opsporing Verzocht (AVROTROS) · Onderzoek rond fataal steekincident Houtwijk · 14-02-2023",
+        "url": "https://opsporingverzocht.avrotros.nl/artikel/onderzoek-rond-fataal-steekincident-houtwijk-4911"
+      },
+      {
+        "name": "NL Times · Snack bar owner from The Hague faces financial ruin after fatal stabbing of husband · 13-08-2023",
+        "url": "https://nltimes.nl/2023/08/13/snack-bar-owner-hague-faces-financial-ruin-fatal-stabbing-husband"
+      },
+      {
+        "name": "Omroep West · Femke was bij weduwe snackbarhouder toen crowdfunding 100.000 euro haalde · 15-08-2023",
+        "url": "https://www.omroepwest.nl/nieuws/4747568/femke-was-bij-weduwe-snackbarhouder-toen-crowdfunding-100000-euro-haalde-heel-veel-dankbaarheid"
+      },
+      {
+        "name": "NOS · Cafetaria van doodgestoken snackbarhouder Den Haag na jaar weer open · 24-01-2024",
+        "url": "https://nos.nl/artikel/2506131-cafetaria-van-doodgestoken-snackbarhouder-den-haag-na-jaar-weer-open"
+      },
+      {
+        "name": "FunX · Tienermeisje dat geliefde snackbareigenaar Wei Chen vermoordde krijgt een jaar cel en tbs · 12-10-2023",
+        "url": "https://www.funx.nl/news/den-haag/d829faf3-37a6-4c53-a9da-e305ced37449/tienermeisje-dat-geliefde-snackbareigenaar-wei-chen-vermoordde-krijgt-een-jaar-cel-en-tbs"
+      }
+    ]
+  },
+  {
+    "id": "nl-tilburg-2020",
+    "date": "2020-02-22",
+    "country": "NL",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "NL Times · Dutch-Chinese woman attacked after asking others to stop singing coronavirus-song · 24-02-2020",
+        "url": "https://nltimes.nl/2020/02/24/dutch-chinese-woman-attacked-asking-others-stop-singing-coronavirus-song"
+      },
+      {
+        "name": "Univers (Tilburg University) · Student attacked in campus housing complex: “They sang about the coronavirus and pulled out knives” · 27-02-2020",
+        "url": "https://universonline.nl/?p=20775"
+      },
+      {
+        "name": "DutchReview · Dutch-Chinese woman attacked after asking a group of Dutch boys to stop singing a racist song · 24-02-2020",
+        "url": "https://dutchreview.com/news/coronavirus-dutch-chinese-woman-attacked-over-racist-song/"
+      }
+    ]
+  },
+  {
+    "id": "nl-rotterdam-2020",
+    "date": "2020-02",
+    "country": "NL",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "Hart van Nederland · Vriendinnen mishandeld om coronavirus, Aziatische Nederlanders starten petitie · 10-02-2020",
+        "url": "https://www.hartvannederland.nl/112/artikelen/petitie-aziatische-nderlanders-coronavirus"
+      }
+    ]
+  },
+  {
+    "id": "nl-wageningen-2020",
+    "date": "2020-02-08",
+    "country": "NL",
+    "type": "intimidation-vandalism",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "DutchNews.nl · Anti-Chinese graffiti scrawled in block of student flats in Wageningen · 10-02-2020",
+        "url": "https://www.dutchnews.nl/2020/02/anti-chinese-graffiti-scrawled-in-block-of-student-flats-in-wageningen/"
+      },
+      {
+        "name": "Hart van Nederland · Vriendinnen mishandeld om coronavirus, Aziatische Nederlanders starten petitie · 10-02-2020",
+        "url": "https://www.hartvannederland.nl/112/artikelen/petitie-aziatische-nderlanders-coronavirus"
+      }
+    ]
+  },
+  {
+    "id": "nl-amsterdam-750-book-2025",
+    "date": "2025-05-31",
+    "country": "NL",
+    "type": "stereotyping",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "AT5 · Chinese gemeenschap geschokt over 'stereotyperende' zin in boek Amsterdam 750 · 31-05-2025",
+        "url": "https://www.at5.nl/artikelen/232781/chinese-gemeenschap-geschokt-over-stereotyperende-zin-in-boek-amsterdam-750"
+      },
+      {
+        "name": "DutchNews.nl · Ni hao! Amsterdam educational book sparks racism complaints · 31-05-2025",
+        "url": "https://www.dutchnews.nl/2025/05/ni-hao-amsterdam-educational-book-sparks-racism-complaints/"
+      },
+      {
+        "name": "NH Nieuws · Chinese gemeenschap protesteert tegen anti-Aziatisch racisme: 'Ik heet geen Ni Hao' · 05-06-2025",
+        "url": "https://www.nhnieuws.nl/nieuws/349289/protest-anti-aziatisch-racisme-amsterdam-halsema"
+      }
+    ]
+  },
+  {
+    "id": "nl-den-haag-bike-2020",
+    "date": "2020-03",
+    "country": "NL",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "BuzzFeed News · Men Yelling “Chinese” Tried To Punch Her Off Her Bike. She’s The Latest Victim Of Racist Attacks Linked To Coronavirus. · 04-03-2020",
+        "url": "https://www.buzzfeednews.com/article/meghara/coronavirus-racism-europe-covid-19"
+      },
+      {
+        "name": "NextShark · Korean Woman Nearly Punched By 2 Men in the Netherlands Over Coronavirus Panic · 04-03-2020",
+        "url": "https://nextshark.com/netherlands-jiye-seong-yu-punched"
+      },
+      {
+        "name": "Koreaboo · Korean Woman Escapes Racist Attack In The Netherlands Over Coronavirus · 05-03-2020",
+        "url": "https://www.koreaboo.com/news/korean-woman-escapes-racist-attack-netherlands-coronavirus/"
+      }
+    ]
+  },
+  {
+    "id": "nl-zaandam-jagersplas-2020",
+    "date": "2020-06-21",
+    "country": "NL",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "NH Nieuws · Aziatische jongen (16) krijgt keiharde trap: “Ze riepen racistische dingen naar me” · 22-06-2020",
+        "url": "https://www.nhnieuws.nl/nieuws/269132/aziatische-jongen-16-krijgt-keiharde-trap-ze-riepen-racistische-dingen-naar-me"
+      },
+      {
+        "name": "NH Nieuws · “De maat is vol!” Aziatische belangenorganisatie roept op tot aangiftes · 23-06-2020",
+        "url": "https://www.nhnieuws.nl/nieuws/269185/de-maat-is-vol-aziatische-belangenorganisatie-roept-op-tot-aangiftes"
+      },
+      {
+        "name": "The Korea Herald · Ethnic Korean teen assaulted in Netherlands in racist attack · 25-06-2020",
+        "url": "https://www.koreaherald.com/article/2349428"
+      },
+      {
+        "name": "Openbaar Ministerie · Verdachte aangehouden na schop tegen hoofd van jongen bij Jagersplas Zaandam · 08-07-2020",
+        "url": "https://www.om.nl/actueel/nieuws/2020/07/08/verdachte-aangehouden-na-schop-tegen-hoofd-van-jongen-bij-jagersplas-zaandam"
+      },
+      {
+        "name": "Openbaar Ministerie · OM eist taakstraf voor trap tegen hoofd, Jagersplas Zaandam · 19-01-2021",
+        "url": "https://www.om.nl/actueel/nieuws/2021/01/19/om-eist-taakstraf-voor-trap-tegen-hoofd-jagersplas-zaandam"
+      }
+    ]
+  },
+  {
+    "id": "nl-radio10-song-2020",
+    "date": "2020-02-06",
+    "country": "NL",
+    "type": "stereotyping",
+    "motive": "origin-link",
+    "reviewed": "2026-12-12",
+    "sources": [
+      {
+        "name": "BNNVARA / Joop · Nederlands-Chinese gemeenschap doet aangifte tegen haatzaaiend carnavalslied · 10-02-2020",
+        "url": "https://www.bnnvara.nl/joop/artikelen/nederlands-chinese-gemeenschap-doet-aangifte-tegen-haatzaaiend-carnavalslied"
+      },
+      {
+        "name": "AT5 · Aziaten in Amsterdam gediscrimineerd door coronavirus: al vierhonderd meldingen · 12-02-2020",
+        "url": "https://www.at5.nl/artikelen/200051/aziaten-in-amsterdam-gediscrimineerd-door-coronavirus-al-vierhonderd-meldingen"
+      },
+      {
+        "name": "DutchNews.nl · 50,000 sign coronavirus petition, as Chinese community speaks out · 11-02-2020",
+        "url": "https://www.dutchnews.nl/2020/02/50000-sign-coronavirus-petition-as-chinese-community-speaks-out/"
+      },
+      {
+        "name": "Openbaar Ministerie · OM beoordeelt aangifte tegen Corona-lied · 14-02-2020",
+        "url": "https://www.om.nl/actueel/nieuws/2020/02/14/om-beoordeelt-aangifte-tegen-corona-lied"
+      },
+      {
+        "name": "Openbaar Ministerie · Geen vervolging radio-dj vanwege 'coronalied' · 04-06-2020",
+        "url": "https://www.om.nl/actueel/nieuws/2020/06/04/geen-vervolging-radio-dj-vanwege-coronalied"
+      },
+      {
+        "name": "Gerechtshof Amsterdam · DJ niet vervolgd voor groepsbelediging en aanzetten tot discriminatie van Chinezen · 03-2021",
+        "url": "https://www.rechtspraak.nl/organisatie-en-contact/organisatie/gerechtshoven/gerechtshof-amsterdam/nieuws/2021/03/dj-niet-vervolgd-voor-groepsbelediging-en-aanzetten-tot-discriminatie-van-chinezen"
+      }
+    ]
+  },
+  {
+    "id": "nl-amsterdam-bike-2020",
+    "date": "2020-03",
+    "country": "NL",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-12",
+    "sources": [
+      {
+        "name": "Nederlands Dagblad · Sinds uitbraak van coronavirus zijn Aziatische mensen mikpunt van beledigingen · 12-03-2020",
+        "url": "https://www.nd.nl/nieuws/nederland/959330/spugen-naar-kinderwagen-van-die-coronachinees"
+      }
+    ]
+  },
+  {
+    "id": "nl-den-haag-delft-train-2020",
+    "date": "2020-03",
+    "country": "NL",
+    "type": "stereotyping",
+    "motive": "origin-link",
+    "reviewed": "2026-12-12",
+    "sources": [
+      {
+        "name": "Nederlands Dagblad · Sinds uitbraak van coronavirus zijn Aziatische mensen mikpunt van beledigingen · 12-03-2020",
+        "url": "https://www.nd.nl/nieuws/nederland/959330/spugen-naar-kinderwagen-van-die-coronachinees"
+      }
+    ]
+  },
+  {
+    "id": "nl-maastricht-carnival-2020",
+    "date": "2020-02",
+    "country": "NL",
+    "type": "stereotyping",
+    "motive": "origin-link",
+    "reviewed": "2026-12-12",
+    "sources": [
+      {
+        "name": "Nederlands Dagblad · Sinds uitbraak van coronavirus zijn Aziatische mensen mikpunt van beledigingen · 12-03-2020",
+        "url": "https://www.nd.nl/nieuws/nederland/959330/spugen-naar-kinderwagen-van-die-coronachinees"
+      }
+    ]
+  },
+  {
+    "id": "be-brussels-fonsny-2020",
+    "date": "2020-03-07",
+    "country": "BE",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "VRT NWS · Man of East Asian origin suffers victim of racist attack in Brussels · 11-03-2020",
+        "url": "https://www.vrt.be/vrtnws/en/2020/03/11/man-of-east-asian-origin-suffers-victim-of-racist-attack-in-brus/"
+      },
+      {
+        "name": "The Brussels Times · Man attacked, accused of causing coronavirus in Belgium · 11-03-2020",
+        "url": "https://www.brusselstimes.com/belgium/99790/man-attacked-accused-of-causing-coronavirus-in-belgium/"
+      }
+    ]
+  },
+  {
+    "id": "be-brussels-schaerbeek-2020",
+    "date": "2020-03-01",
+    "country": "BE",
+    "type": "assault",
+    "motive": "origin-link",
+    "reviewed": "2026-12-11",
+    "sources": [
+      {
+        "name": "La Libre Belgique · Une Bruxelloise d'origine asiatique témoigne : « Je me suis fait traiter de coronavirus. On m'a craché dessus » · 04-03-2020",
+        "url": "https://www.lalibre.be/belgique/societe/2020/03/04/une-bruxelloise-dorigine-asiatique-temoigne-je-me-suis-fait-traiter-de-coronavirus-on-ma-crache-dessus-G5LBARYWE5EJRADSEUAITZ53LM/"
+      },
+      {
+        "name": "The Brussels Times · 'They spat on me': Chinese-Belgian targeted by coronavirus harassment in Brussels · 04-03-2020",
+        "url": "https://www.brusselstimes.com/98367/they-spat-on-me-chinese-belgian-targeted-by-coronavirus-harassment-in-brussels"
+      }
+    ]
+  }
+]

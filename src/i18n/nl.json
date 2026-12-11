@@ -1,0 +1,340 @@
+{
+  "code": "nl",
+  "htmlLang": "nl",
+  "label": "Nederlands",
+  "ui": {
+    "site_name": "Archief van anti-Aziatisch racisme in Nederland",
+    "site_short": "Anti-Aziatisch racisme",
+    "skip": "Naar de inhoud",
+    "language": "Taal",
+    "menu": "Menu",
+    "nav_cases": "Dossiers",
+    "nav_standards": "Werkwijze & bronnen",
+    "nav_submit": "Zaak aanmelden",
+    "search_label": "Zoek in dossiers",
+    "search_placeholder": "Zoek in dossiers",
+    "latest": "Nieuwste dossiers",
+    "all_files": "Alle dossiers",
+    "help_title": "Hulp nodig?",
+    "help_text": "Bel bij spoed <strong>112</strong>. Discriminatie of een incident melden:",
+    "help_police": "Politie (geen spoed)",
+    "help_antidiscrimination": "Antidiscriminatievoorziening",
+    "help_victims": "Slachtofferhulp",
+    "footer": "Een onafhankelijk archief, beheerd door vrijwilligers. De dossiers vatten gepubliceerde bronnen samen; die staan bij elk dossier. Ontwerp: <a href='https://html5up.net'>HTML5 UP</a> (CC BY 3.0).",
+    "filter_search": "Zoeken",
+    "filter_search_ph": "Naam, plaats of trefwoord",
+    "filter_year": "Jaar",
+    "filter_type": "Soort",
+    "all_years": "Alle jaren",
+    "all_types": "Alle soorten",
+    "showing": "{shown} van {total} dossiers",
+    "clear": "Filters wissen",
+    "no_match": "Geen dossiers gevonden met deze filters.",
+    "source_one": "1 bron",
+    "source_many": "{n} bronnen",
+    "date": "Datum",
+    "place": "Plaats",
+    "setting": "Locatie",
+    "victims": "Slachtoffer(s)",
+    "case_id": "Dossiernummer",
+    "established": "Wat vaststaat",
+    "proceedings": "Politie en rechtspraak",
+    "responses": "Reacties",
+    "sources": "Bronnen",
+    "reviewed": "Bronnen laatst gecontroleerd op {date}.",
+    "correction_prompt": "Klopt er iets niet of ontbreekt er iets?",
+    "correction_link": "Stel een correctie voor",
+    "all_cases": "Alle dossiers",
+    "corroborated": "Bevestigd",
+    "motive_not_established": "Rechtbank: geen racistisch motief vastgesteld",
+    "motive_notice": "<strong>Rechtbank: geen racistisch motief vastgesteld.</strong> Volgens de rechtbank werd Chen gestoken ‘zonder enige, voor de rechtbank, begrijpelijke aanleiding’; het vonnis noemt geen racistisch motief. Een vriendin van het echtpaar vertelde FunX dat de daders het gezin na onenigheid over de coronamaatregelen vaak lastigvielen en racistische opmerkingen maakten. Opname in dit archief is geen bewering dat de aanval racistisch was.",
+    "type_killing": "Doodslag",
+    "type_assault": "Mishandeling en bedreiging",
+    "type_intimidation-vandalism": "Intimidatie en vernieling",
+    "country_NL": "Nederland",
+    "country_BE": "België",
+    "months": [
+      "januari",
+      "februari",
+      "maart",
+      "april",
+      "mei",
+      "juni",
+      "juli",
+      "augustus",
+      "september",
+      "oktober",
+      "november",
+      "december"
+    ],
+    "date_full": "{d} {month} {y}",
+    "date_month": "{month} {y}",
+    "fig_nl": "Dossiers in Nederland",
+    "fig_sources": "Geciteerde bronnen",
+    "notfound_title": "Pagina niet gevonden",
+    "notfound_text": "Deze pagina bestaat niet. Dossiernummers veranderen nooit; misschien bevat de link een typfout.",
+    "translation_note": "",
+    "type_stereotyping": "Belediging en stereotypering",
+    "fig_be": "Dossiers in België"
+  },
+  "index": {
+    "title": "Dossiers",
+    "description": "Een archief met bronvermelding van racisme tegen mensen van Oost- en Zuidoost-Aziatische afkomst in Nederland, van geweld tot stereotypering.",
+    "h1": "Anti-Aziatisch racisme in Nederland",
+    "subtitle": "Geweld, bedreiging en stereotypering, met bronnen vastgelegd",
+    "intro": "Dit archief houdt één dossier bij per incident van racisme tegen mensen van Oost- of Zuidoost-Aziatische afkomst, of mensen die daarvoor werden aangezien: van aanvallen, bedreigingen en doodslag tot stereotypering door instellingen. Het richt zich op Nederland en omvat ook België en Luxemburg. Elk dossier beschrijft wat gepubliceerde bronnen vaststellen: wie er getroffen werd, wat er gebeurde, wat politie en rechter deden en hoe mensen reageerden. Bij elke bewering staat de bron.",
+    "btn_browse": "Bekijk de dossiers",
+    "panels": [
+      {
+        "icon": "fa-pen",
+        "h": "Zaak aanmelden",
+        "p": "Kent u een incident dat ontbreekt, of een uitspraak die een dossier bijwerkt? Laat het ons weten, met bronnen.",
+        "link": "submit",
+        "btn": "Zaak aanmelden"
+      },
+      {
+        "icon": "fa-hands-helping",
+        "h": "Zelf iets meegemaakt?",
+        "p": "Discriminatie kunt u melden bij discriminatie.nl, bij de politie of telefonisch. De nummers staan in het menu.",
+        "link": "help",
+        "btn": "Waar melden"
+      }
+    ],
+    "cases_h": "Dossiers",
+    "about_h": "Over dit archief",
+    "why_h": "Waarom het bestaat",
+    "why_p": "Geweld tegen Aziaten in Nederland wordt zelden apart geteld. Antidiscriminatievoorzieningen publiceren geen cijfers naar afkomst, en zaken verdwijnen binnen enkele dagen uit het nieuws. Dit archief bewaart ze op één plek, met bronnen, zodat ze geciteerd, gevolgd en herinnerd kunnen worden.",
+    "not_h": "Wat het niet is",
+    "not_p": "Het is geen statistiek. De dossiers zijn incidenten die de pers of de rechter bereikten. Het meeste geweld wordt nooit gemeld; een leeg jaar betekent niet dat er niets gebeurde. Nergens staat dat iemand een misdrijf heeft gepleegd, tenzij een rechter dat heeft vastgesteld."
+  },
+  "standards": {
+    "title": "Werkwijze & bronnen",
+    "description": "Hoe zaken worden gekozen, onderbouwd en beschreven, en hoe u een zaak aanmeldt.",
+    "body": "<p>Deze regels bepalen wat in het archief komt en hoe het wordt beschreven. Ze zijn gebaseerd op de redactionele richtlijnen van het <a href='https://cn-vsjfd6ga.penstairs.ai/editorial-standards.html' rel='noopener'>Archive of Violence Against Asians in America</a>.</p><h2 id='scope'>Reikwijdte</h2><p>Het archief legt incidenten vast van racisme tegen mensen van Oost- of Zuidoost-Aziatische afkomst, of mensen die daarvoor werden aangezien, in <strong>Nederland</strong>, en daarnaast in België en Luxemburg.</p><h3 id='categories'>Categorieën</h3><ul><li><strong>Doodslag.</strong> Doodslag op mensen van Aziatische afkomst. Een doodslag die veel reacties in de gemeenschap teweegbracht, kan ook worden opgenomen als geen rechter een racistisch motief heeft vastgesteld. Zulke dossiers krijgen het label <em>Rechtbank: geen racistisch motief vastgesteld</em> en beweren niet dat de aanval racistisch was.</li><li><strong>Mishandeling en bedreiging.</strong> Slaan, schoppen, duwen, bespugen, beroving en bedreiging met geweld, gericht tegen een persoon.</li><li><strong>Intimidatie en vernieling.</strong> Racistische graffiti, vernieling van woningen, winkels of bezittingen, en intimidatie gericht tegen een persoon of groep.</li><li><strong>Belediging en stereotypering.</strong> Scheldwoorden en beledigingen gericht tegen een persoon, en stereotypering in materiaal dat media of instellingen uitgeven, uitzenden of verspreiden, zoals radioprogramma’s of schoolboeken.</li></ul><h2 id='sources'>Bronnen</h2><ul><li>Voorkeursvolgorde: uitspraken (<a href='https://uitspraken.rechtspraak.nl/' rel='noopener'>rechtspraak.nl</a>), verklaringen van het Openbaar Ministerie en de politie, gevestigde nieuwsmedia, en daarna sociale media en verklaringen van slachtoffers, getuigen, nabestaanden en gemeenschapsorganisaties.</li><li>Elke feitelijke zin in een dossier heeft een genummerde verwijzing naar de bron.</li></ul><h2 id='people'>Personen</h2><ul><li>Slachtoffers worden alleen genoemd zoals de bronnen hen noemen, en alleen bij voornaam als meer niet is gepubliceerd. Schuilnamen van de pers worden als zodanig aangegeven. Namen staan in de Latijnse spelling van de bronnen en worden nooit in andere schriften omgezet.</li><li>Afkomst wordt nooit afgeleid uit een naam, foto of accent. Dossiers gebruiken alleen wat bronnen vermelden.</li><li>Verdachten en veroordeelde minderjarigen worden niet genoemd. Een dossier zegt alleen dat iemand een misdrijf pleegde als een rechter dat heeft vastgesteld. Daarvoor heten aanhoudingen en vervolgingen gewoon zo.</li><li>Geen woonadressen, geen beelden van minderjarigen en geen materiaal uit afgeschermde of jeugdzaken.</li></ul><h2 id='status'>Status en correcties</h2><ul><li>Bij elk dossier staat wanneer de bronnen het laatst zijn gecontroleerd. Uitkomsten bij politie en rechter worden bijgewerkt zodra ze bekend zijn.</li><li>Correcties gebeuren openlijk. De geschiedenis van elk dossier staat in de openbare repository; dossiernummers veranderen nooit en worden nooit hergebruikt.</li><li>Slachtoffers, nabestaanden of hun vertegenwoordigers kunnen vragen een dossier aan te passen, te anonimiseren of te verwijderen.</li><li>De Nederlandse en Engelse versie zijn leidend. Andere taalversies zijn vertalingen; bij verschillen gelden de Nederlandse en Engelse tekst.</li></ul><h2 id='contribute'>Een zaak of correctie aanmelden</h2><p>Het archief wordt bijgehouden als openbare repository op GitHub. Meld een zaak via het <a href='submit.html'>meldformulier</a>, met datum, plaats, wat er gebeurde en links naar gepubliceerde bronnen. U mag schrijven in elk van de talen van deze site.</p><ul class='actions'><li><a href='submit.html' class='button primary'>Nieuwe zaak voorstellen</a></li><li><a href='#contribute' data-repo-link='/issues/new?template=correction.md' class='button'>Correctie voorstellen</a></li></ul><p>Bent u zelf aangevallen en wilt u niets openbaar maken? Dan hoeft u deze site niet te gebruiken. Doe aangifte bij de politie en meld het bij de instanties in het menu. Zij kunnen u helpen en houden hun eigen registratie bij.</p>"
+  },
+  "cases": {
+    "nl-den-haag-houtwijk-2023": {
+      "title": "Cafetaria Houtwijk: eigenaar You Wei Chen bij zijn huis doodgestoken",
+      "place": "Houtwijk, Loosduinen, Den Haag",
+      "setting": "Straat bij de woning van het echtpaar, na een confrontatie op een supermarktparkeerplaats",
+      "victims": "You Wei Chen, 39, eigenaar van Cafetaria Houtwijk, door Hart van Nederland beschreven als Chinees. [4] Zijn vrouw Xiao, 41, raakte zwaargewond. [9]",
+      "dateNote": "",
+      "summary": "Op de avond van 27 januari 2023 werden You Wei Chen en zijn vrouw Xiao aangevallen op weg naar huis van hun cafetaria in Houtwijk. Chen werd neergestoken en overleed in het ziekenhuis. Een meisje van 15 werd veroordeeld voor doodslag. Volgens de rechtbank was er geen begrijpelijke aanleiding; een motief is nooit vastgesteld.",
+      "events": [
+        "Het echtpaar dreef sinds 2019 Cafetaria Houtwijk aan de Gerrit van der Veenlaan. [7] Volgens de rechtbank was er al lange tijd onenigheid tussen een groepje jongeren en het echtpaar. Berichten herleiden die tot de coronatijd, onder meer ruzies over het coronatoegangsbewijs. [1][3][10]",
+        "Rond 21.00 uur op vrijdag 27 januari 2023, na sluitingstijd, had het echtpaar een woordenwisseling met twee tienermeisjes op de parkeerplaats achter een supermarkt aan de Hildo Kroplaan. Zo’n 160 meter verderop, op het Dr. H.E. van Geldererf vlak bij hun huis, werden zij geslagen en geschopt. [1][7]",
+        "Chen werd drie keer gestoken, in de borst en de rug, en overleed in het ziekenhuis. Xiao raakte zwaargewond. [2][9]",
+        "Binnen enkele uren werden drie minderjarigen aangehouden: twee meisjes van 15 en 17 en een jongen van 17. [2]"
+      ],
+      "proceedings": "Op 12 oktober 2023 veroordeelde de rechtbank Den Haag het meisje van 15 voor doodslag en openlijk geweld tot 12 maanden jeugddetentie en jeugd-tbs (PIJ-maatregel). De twee 17-jarigen werden vrijgesproken van doodslag maar veroordeeld voor openlijk geweld, tot 10 en 6 maanden jeugddetentie, beiden met jeugd-tbs. De drie moeten samen ruim € 96.000 schadevergoeding betalen. [1][2] Volgens de rechtbank werd Chen ‘zonder enige, voor de rechtbank, begrijpelijke aanleiding’ gestoken. Een motief is niet vastgesteld. [1][3] Volgens FunX, op gezag van een vriendin van het echtpaar, vielen de daders het gezin sinds onenigheid over de coronamaatregelen vaak lastig en maakten ze racistische opmerkingen. Een racistisch motief kwam volgens FunX niet naar voren uit het vonnis. [11]",
+      "response": "Buurtbewoners openden een condoleanceregister in wijkcentrum Bokkefort en legden witte bloemen, ‘de kleur van rouw voor de Chinese gemeenschap’, zei een bewoner. [4] Op vrijdag 3 februari 2023 liepen honderden mensen een stille tocht van Bokkefort naar de cafetaria, met witte bloemen en lampionnen. Ook Haagse politici liepen mee. [5][6] Xiao kwam in financiële nood: ze kreeg eenmalig € 5.000 van het Schadefonds Geweldsmisdrijven en kreeg het advies haar zaak te verkopen om bijstand te kunnen krijgen. De gemeente zei haar situatie te gaan bekijken. [8] Een GoFundMe-actie van de zussen Femke en Petra haalde ruim € 109.000 op. [9] Op 24 januari 2024 ging Cafetaria Houtwijk weer open; Xiao zet de zaak alleen voort. [10]"
+    },
+    "nl-tilburg-2020": {
+      "title": "Studente in Tilburgse lift aangevallen nadat ze mannen vroeg te stoppen met een ‘corona’-lied",
+      "place": "Tilburg, Noord-Brabant",
+      "setting": "Lift van een studentencomplex",
+      "victims": "Cindy (voornaam zoals gepubliceerd), 24, studente aan Tilburg University, in de bronnen beschreven als Nederlandse van Chinese afkomst.",
+      "dateNote": "Berichten van 24 februari 2020 plaatsen de aanval in de voorafgaande zaterdagnacht, rond 23.30 uur.",
+      "summary": "Een 24-jarige Nederlandse studente van Chinese afkomst vroeg een groep jongemannen in de lift van haar studentenflat te stoppen met een carnavalslied over Chinezen en het coronavirus. Ze werd geduwd, met messen bedreigd en hield er een hersenschudding en snijwonden aan over.",
+      "events": [
+        "Rond 23.30 uur op zaterdag 22 februari 2020, tijdens carnaval, stapten vier of vijf jongemannen in de lift van studentencomplex Intermezzo in Tilburg. [2]",
+        "Ze zongen ‘Voorkomen is beter dan Chinezen’, het lied dat Radio 10 eerder die maand had uitgezonden. Toen ze vroeg te stoppen, duwden ze haar. [1][2][3]",
+        "Volgens Univers trokken de mannen messen en zeiden ze het coronavirus te zullen uitroeien. [2] Tegen RTL Nieuws zei ze, zoals NL Times aanhaalt, een hersenschudding en snijwonden op borst en buik te hebben. [1]",
+        "Ze zei zich daarna niet meer veilig te voelen in het complex. [2]"
+      ],
+      "proceedings": "De politie bevestigde een aangifte van mishandeling en bedreiging, deed buurtonderzoek en zocht camerabeelden. In de geraadpleegde bronnen zijn geen aanhoudingen, vervolging of uitspraak gemeld. [1][2]",
+      "response": "Bewoners deelden een getuigenoproep in de Facebookgroep van het complex; volgens Univers kwam er ‘een golf van steun’. De aanval werd veel aangehaald in het debat over het Radio 10-lied. [2]"
+    },
+    "nl-rotterdam-2020": {
+      "title": "Twee vrouwen in Rotterdam mishandeld en beroofd van hun telefoon na ‘coronavirus’-geroep",
+      "place": "Rotterdam, Zuid-Holland",
+      "setting": "Straat, bij de Diergaardesingel",
+      "victims": "Twee vrouwen van Chinese afkomst, door Hart van Nederland de schuilnamen Lisa en Shay gegeven.",
+      "dateNote": "De bron, gepubliceerd op 10 februari 2020, noemt geen exacte datum.",
+      "summary": "Een groep jongeren riep ‘coronavirus’ en maakte hoestgeluiden naar twee vrouwen van Chinese afkomst bij de Diergaardesingel. Toen een van hen ging filmen, viel de groep aan: beide vrouwen werden geslagen en raakten hun telefoon kwijt. De politie hield meerdere jongeren aan.",
+      "events": [
+        "Begin februari 2020 riep een groep jongeren bij de Diergaardesingel in Rotterdam ‘coronavirus’ naar twee vrouwen van Chinese afkomst en maakte hoestgeluiden. [1]",
+        "Toen Shay hen filmde, eiste een van hen dat ze de beelden wiste. Shay werd aan haar haren getrokken; Lisa kreeg klappen op haar achterhoofd en kaak. Beiden raakten hun telefoon kwijt. Twee voorbijgangsters grepen in. [1]"
+      ],
+      "proceedings": "De politie was snel ter plaatse en hield meerdere jongeren aan. In de geraadpleegde bronnen is geen vervolging of uitspraak gemeld. [1]",
+      "response": "De mishandeling werd gemeld bij de start van de petitie ‘Wij zijn geen virussen’. [1]"
+    },
+    "nl-wageningen-2020": {
+      "title": "Anti-Chinese leuzen en uitwerpselen in Wageningse studentenflat",
+      "place": "Wageningen, Gelderland",
+      "setting": "Studentenflat aan de Bornsesteeg",
+      "victims": "Chinese studenten die in het gebouw woonden. Er is niemand bij naam genoemd.",
+      "dateNote": "DutchNews (10 februari 2020) dateert de vernielingen in het voorafgaande weekend, 8–9 februari.",
+      "summary": "In een Wageningse studentenflat werden racistische leuzen als ‘Die Chinese’ en ‘Chinese corona’ geschreven, werden uitwerpselen in een lift gesmeerd en werd een Chinese vlag van de deur van een student gerukt. De politie stelde een onderzoek in.",
+      "events": [
+        "In het weekend van 8–9 februari 2020 werden in een studentenflat aan de Bornsesteeg leuzen als ‘Die Chinese’ en ‘Chinese corona’ geschreven. In een lift lagen uitwerpselen, op de vloer urine, en van de deur van een studentenkamer werd een Chinese vlag gerukt. [1][2]"
+      ],
+      "proceedings": "De politie stelde een onderzoek in en vroeg om tips. In de geraadpleegde bronnen zijn geen verdachten gemeld. [1]",
+      "response": "De burgemeester van Wageningen, Wageningen University & Research en verhuurder Idealis veroordeelden de teksten in een gezamenlijke verklaring. Hart van Nederland meldde het incident bij de start van de petitie ‘Wij zijn geen virussen’. [2]"
+    },
+    "be-brussels-fonsny-2020": {
+      "title": "Man in Brussel geslagen aan de Fonsnylaan, beschuldigd van het coronavirus",
+      "place": "Sint-Gillis, Brussel",
+      "setting": "Straat, Fonsnylaan bij station Brussel-Zuid",
+      "victims": "Een 24-jarige man die het Brusselse parket en de pers beschrijven als van (Oost-)Aziatische afkomst. Hij is niet bij naam genoemd.",
+      "dateNote": "Bronnen van 11 maart 2020 plaatsen de aanval op de voorafgaande zaterdagavond.",
+      "summary": "Rond 23.00 uur op een zaterdag begin maart 2020 schold een 22-jarige man bij station Brussel-Zuid een 24-jarige van Aziatische afkomst uit, noemde hem de oorzaak van het coronavirus in België en sloeg hem meermaals in het gezicht. De verdachte werd aangehouden en later door een onderzoeksrechter vrijgelaten.",
+      "events": [
+        "Rond 23.00 uur op zaterdag 7 maart 2020 werd de politie geroepen voor een vechtpartij aan de Fonsnylaan, vlak bij station Brussel-Zuid. [1][2]",
+        "Volgens getuigen schold een 22-jarige man het slachtoffer eerst uit en noemde hem de ‘oorzaak’ van het coronavirus, waarna hij hem meermaals in het gezicht sloeg. De verklaring van het slachtoffer bevestigde dit; hij herkende de aanvaller. [1][2]",
+        "Volgens VRT zwaaide de aanvaller met een mes en had het slachtoffer een gebroken fles. [1]"
+      ],
+      "proceedings": "De 22-jarige werd aangehouden, overgedragen aan het Brusselse parket en verhoord door een onderzoeksrechter, die hem vrijliet. In de geraadpleegde bronnen is geen vervolging of uitspraak gemeld. [1][2]",
+      "response": "De aanval werd gemeld naast andere coronagerelateerde intimidatie van Aziatische Belgen in Brussel in dezelfde weken."
+    },
+    "be-brussels-schaerbeek-2020": {
+      "title": "Vrouw aan Brusselse bushalte ‘coronavirus’ genoemd, bedreigd en bespuugd",
+      "place": "Schaarbeek, Brussel",
+      "setting": "Bushalte en stadsbus",
+      "victims": "Een jonge vrouw van Chinese afkomst die haar hele leven in Brussel woont. Ze is in de pers niet bij naam genoemd.",
+      "dateNote": "La Libre dateert het incident op de zondagavond vóór haar bericht van 4 maart 2020.",
+      "summary": "Een groep jongeren aan een bushalte in Schaarbeek riep ‘coronavirus’ naar een Chinees-Belgische vrouw, volgde haar de bus in, dreigde haar te slaan en haar telefoon af te pakken, en bespuugde haar. Ze diende klacht in wegens belediging, discriminatie en bedreiging.",
+      "events": [
+        "Op zondagavond 1 maart 2020 noemde een groep van ongeveer vijf tieners aan een bushalte een vrouw van Chinese afkomst ‘coronavirus’. [1][2]",
+        "Ze volgden haar de bus in en dreigden haar te slaan en haar telefoon af te pakken. Bij het uitstappen werd ze bespuugd. [1][2]",
+        "Ze vertelde La Libre dat haar moeder enkele dagen eerder het gebaar van keelafsnijden kreeg toegeworpen omdat ze Aziatisch is. [1]"
+      ],
+      "proceedings": "Ze diende klacht in wegens discriminatie, bedreiging met geweld en belediging. Politiezone Brussel-Noord liet weten contact met haar op te nemen om een onderzoek te openen. In de geraadpleegde bronnen is geen uitkomst gemeld. [1][2]",
+      "response": "Ze deelde haar verhaal op Facebook, waar het veel werd gedeeld. Tegen The Brussels Times zei ze dat het coronavirus wordt gebruikt als excuus om bevolkingsgroepen aan te vallen op basis van hun afkomst. [2]"
+    },
+    "nl-amsterdam-750-book-2025": {
+      "title": "Kinderboek Amsterdam 750 leert leerlingen dat Chinese toeristen het fietspad blokkeren",
+      "place": "Amsterdam, Noord-Holland",
+      "setting": "Bordspel ‘Amsterdam Duivenbord’ in het kinderboek ‘Mijn 750-jarige stad’, uitgedeeld op basisscholen",
+      "victims": "Er werd niemand persoonlijk getroffen. Chinese en andere Aziatische Amsterdammers zeiden zich gekwetst te voelen. Ruim 30.000 basisschoolleerlingen kregen het boek. [1][3]",
+      "dateNote": "Datum van de eerste berichten. De geraadpleegde bronnen zeggen niet wanneer het boek werd uitgedeeld.",
+      "summary": "Een gratis boek voor 750 jaar Amsterdam, uitgedeeld aan ruim 30.000 basisschoolleerlingen, bevatte een bordspelvakje met de tekst ‘Ni Hao! Chinese toeristen blokkeren het fietspad.’ Chinees-Nederlandse organisaties noemden het een racistisch stereotype. De uitgever bood excuses aan; burgemeester Halsema noemde de tekst ongelukkig en onprettig.",
+      "events": [
+        "Het boek ‘Mijn 750-jarige stad’, gemaakt door uitgeverij Pavlov met de gemeente en scholen en uitgedeeld aan ruim 30.000 basisschoolleerlingen, bevat het bordspel ‘Amsterdam Duivenbord’, een variant op het ganzenbord. Op vakje 42 staat: “Ni Hao! Chinese toeristen blokkeren het fietspad. Om ze te ontwijken ga je terug naar vakje 39.” [1][2]",
+        "Op 31 mei 2025 stuurden leden van de Chinese gemeenschap een brief aan burgemeester Femke Halsema. Ze vroegen hoe de passage tot stand kwam, om publieke excuses en om een herdruk. Sommigen legden een verband tussen het getal 39 en een grap uit 2013 bij Holland’s Got Talent (‘Nummer 39 met rijst?’). De uitgever sprak van ‘extreem toeval’. [1]",
+        "Hui-Hui Pan, oprichter van het Pan Asian Collective, sprak van ‘racisme in een kinderversie, verspreid door de stad zelf’. Denk-fractievoorzitter Sheher Khan stelde schriftelijke vragen aan het college. [2]",
+        "Op 5 juni 2025 demonstreerden leden van de Chinese gemeenschap voor de Stopera. Halsema sprak daarna met een aantal van hen. [3]"
+      ],
+      "proceedings": "Geen strafzaak. Er werd geen betrokkenheid van politie of justitie gemeld. [1][2][3]",
+      "response": "Uitgeverij Pavlov bood excuses aan. Partner Michiel Haans: ‘Als we het terug konden draaien, hadden we er meteen “toeristen” van gemaakt.’ Halsema noemde de tekst ongelukkig en onprettig: ‘Een kinderboek moet álle kinderen in Amsterdam een prettig en veilig gevoel geven en dat is in dit geval niet gelukt.’ Een demonstrant: ‘We kregen een excuus, maar niet één die erkent dat dit een racistische uiting is.’ [1][2][3]"
+    },
+    "nl-den-haag-bike-2020": {
+      "title": "Man op scooter roept ‘Chinese’ en probeert Koreaanse fietser in Den Haag te slaan",
+      "place": "Den Haag, Zuid-Holland",
+      "setting": "Een stille straat op weg naar huis van dansles, na 22.00 uur",
+      "victims": "Jiye Seong-Yu (29), Koreaanse tolk, woonachtig in Den Haag. [1][2]",
+      "dateNote": "Berichten van 4 maart 2020 spreken van ‘maandag’, dus waarschijnlijk 2 maart 2020.",
+      "summary": "Jiye Seong-Yu fietste na 22.00 uur alleen naar huis toen twee mannen op een scooter ‘Chinese’ riepen en de duopassagier haar probeerde te slaan. Ze week uit, viel bijna en de mannen reden weg. Ze deed online aangifte.",
+      "events": [
+        "Toen Jiye Seong-Yu na 22.00 uur alleen van dansles naar huis fietste, in een straat waar verder niemand was, kwamen twee mannen op een scooter naast haar rijden. Ze riepen ‘Chinese’. [1][2][3]",
+        "De man achterop probeerde haar te slaan. Ze week uit en viel bijna; de mannen reden weg. [1][2][3]",
+        "Tegen BuzzFeed News zei ze met Koreaanse vrienden in Nederland een organisatie te willen oprichten om aandacht te vragen voor anti-Aziatisch racisme. [1][2]"
+      ],
+      "proceedings": "Ze deed online aangifte. De politie zei weinig te kunnen doen tenzij veel meer mensen soortgelijke incidenten melden. In de geraadpleegde bronnen is geen aanhouding gemeld. [1][2]",
+      "response": "Er werd geen officiële reactie op dit incident gemeld. BuzzFeed News bracht het als onderdeel van een golf van aanvallen op mensen met een Oost-Aziatisch uiterlijk in Europa, in verband met het coronavirus. [1]"
+    },
+    "nl-zaandam-jagersplas-2020": {
+      "title": "Jongen (16) bij de Jagersplas in Zaandam uitgescholden om zijn Aziatische afkomst en tegen het hoofd getrapt",
+      "place": "Zaandam, Noord-Holland",
+      "setting": "Recreatieplas Jagersplas, op een zondagmiddag met vrienden",
+      "victims": "Een 16-jarige jongen van wie de ouders in Zuid-Korea zijn geboren, alleen aangeduid als Y. NH Nieuws gebruikte de schuilnaam Yanii. [1][2]",
+      "summary": "Op 21 juni 2020 zat een 16-jarige jongen met Zuid-Koreaanse ouders bij de Jagersplas te kaarten toen een groep jongens hem uitschold voor ‘kankerchino’ en ‘coronachinees’. De groep groeide tot zo’n twintig man en hij kreeg een trap in zijn gezicht. Een 16-jarige werd aangehouden. Het OM stelde vast dat deze verdachte de scheldwoorden niet had geroepen en eiste 60 uur taakstraf voor poging tot zware mishandeling.",
+      "events": [
+        "Y. zat met vrienden te kaarten bij de Jagersplas toen drie onbekende jongens hem ‘kankerchino’ en zijn vriend ‘kankervriend’ noemden. Ze kwamen terug met meer jongens, en later met zo’n twintig, die ‘coronachinees’ riepen. [1][2]",
+        "Hij moest ‘sorry baas’ zeggen. Hij weigerde en zei alleen ‘sorry’. Daarna kreeg hij een harde trap in zijn gezicht. Een 13-jarige filmde de trap; de video werd veel gedeeld op sociale media. [1][4]",
+        "Zijn moeder vertelde The Korea Herald dat hij een blauwe plek in zijn gezicht had en dat hij ‘duidelijk werd aangevallen omdat hij Aziatisch is’. [3]"
+      ],
+      "proceedings": "Y. deed aangifte, met hulp van Asian Raisins. [2] Op 4 juli 2020 werd een 16-jarige uit Zaandam aangehouden op verdenking van poging tot doodslag. Op 6 juli liet de rechter-commissaris hem onder voorwaarden vrij in afwachting van het onderzoek. De 13-jarige die de trap filmde werd gehoord. [4] Op een besloten jeugdzitting op 19 januari 2021 eiste het OM 60 uur taakstraf voor poging tot zware mishandeling. Volgens het OM zijn de jongens die de scheldwoorden riepen nooit geïdentificeerd en had de verdachte ze niet geroepen; het schoppen had daarom geen racistisch aspect. De uitspraak is in de geraadpleegde bronnen niet gevonden. [5]",
+      "response": "De Zuid-Koreaanse ambassade in Nederland vroeg de lokale politie en het ministerie van Buitenlandse Zaken om passende maatregelen. [3] Asian Raisins riep slachtoffers van anti-Aziatisch racisme op aangifte te doen: ‘Er is nu een generatie die er genoeg van heeft.’ [2]",
+      "note": "<strong>OM: geen racistisch aspect aan de trap.</strong> Volgens het Openbaar Ministerie had de jongen die werd vervolgd voor de trap de scheldwoorden niet geroepen, en zijn de jongens die dat wel deden nooit geïdentificeerd. Dit dossier is opgenomen omdat de bronnen vastleggen dat Y. vóór de trap werd uitgescholden om zijn Aziatische afkomst.",
+      "dateNote": ""
+    },
+    "nl-radio10-song-2020": {
+      "title": "Radio 10 zendt het lied ‘Voorkomen is beter dan Chinezen’ uit",
+      "place": "Nederland, landelijke radio",
+      "setting": "Een avondprogramma op de landelijke zender Radio 10",
+      "victims": "Er werd niemand persoonlijk getroffen. 57 Chinees-Nederlandse organisaties noemden het lied discriminerend en haatzaaiend. [1]",
+      "dateNote": "Datum volgens het Openbaar Ministerie. Eén bericht spreekt van een vrijdag.",
+      "summary": "Op 6 februari 2020 zond een dj van Radio 10 een carnavalslied uit, gezongen door een typetje van hemzelf, met de titel ‘Voorkomen is beter dan Chinezen’. De dj en de zender boden excuses aan. Vijf mensen deden aangifte. Het OM zag af van vervolging omdat het lied als satire moest worden opgevat, en in maart 2021 besliste het gerechtshof Amsterdam dat de dj niet wordt vervolgd.",
+      "events": [
+        "Op 6 februari 2020 werd het lied uitgezonden op Radio 10. Het wordt gezongen door ‘Rotterdamse Toon’, een fictief typetje van de dj dat satirisch op de actualiteit reageert. In de tekst staan onder meer “stink-Chinezen”, “Vreet geen Chinees, dan heb je niets te vrezen, want voorkomen is beter dan Chinezen”. [1][5]",
+        "De dj bood de volgende dag excuses aan. Radio 10 bood vertegenwoordigers van de gemeenschap excuses aan en haalde de video’s van het lied van de website. [1]",
+        "57 Chinees-Nederlandse organisaties noemden het lied in een gezamenlijke verklaring discriminerend en haatzaaiend. Meldpunt Discriminatie Regio Amsterdam noemde het ‘smakeloos’. Het lied was de aanleiding voor de petitie ‘Wij zijn geen virussen’, die binnen enkele dagen zo’n 50.000 handtekeningen kreeg. [1][2][3]"
+      ],
+      "proceedings": "Vijf mensen deden aangifte tegen de dj en Radio 10; politie en Meldpunt Discriminatie kregen vele honderden meldingen. [4][5] Op 4 juni 2020 besloot het OM niet te vervolgen. Volgens het OM moet het lied satirisch worden opgevat, past het ‘binnen de context van de artistieke expressie’ en is het ‘niet onnodig grievend’. Het OM hield ook rekening met de excuses van de dj. [5] Tegen die beslissing werd beklag gedaan bij het gerechtshof Amsterdam, dat in maart 2021 besliste dat de dj niet wordt vervolgd voor groepsbelediging of aanzetten tot discriminatie. [6]",
+      "response": "De dj ging ook in gesprek met een deel van de Chinese gemeenschap. Het OM zei te beseffen dat het lied grote impact op de Chinese gemeenschap heeft gehad. [5]"
+    },
+    "nl-amsterdam-bike-2020": {
+      "title": "Jonge vrouw in Amsterdam van haar fiets geduwd: ‘alle Chinezen hebben corona’",
+      "place": "Amsterdam, Noord-Holland",
+      "setting": "Op de fiets",
+      "victims": "Een jonge vrouw, beschreven als Chinees. Er is geen naam gepubliceerd. [1]",
+      "dateNote": "Gemeld op 12 maart 2020. De bron noemt de datum van het incident niet.",
+      "summary": "Het Nederlands Dagblad meldde dat een jonge vrouw in Amsterdam van haar fiets werd geduwd omdat ze Chinees is en ‘alle Chinezen corona hebben’. Verdere details zijn niet gepubliceerd.",
+      "events": [
+        "Een jonge vrouw in Amsterdam werd van haar fiets geduwd, omdat ze Chinees is en ‘alle Chinezen corona hebben’. [1]"
+      ],
+      "proceedings": "De bron vermeldt niet of de politie erbij betrokken was. [1]",
+      "response": ""
+    },
+    "nl-den-haag-delft-train-2020": {
+      "title": "Vrouw in de trein van Den Haag naar Delft: ‘jullie gele apen hebben geen idee van hygiëne’",
+      "place": "Den Haag – Delft, Zuid-Holland",
+      "setting": "In de trein tussen Den Haag en Delft",
+      "victims": "Een vrouw die de bron noemt onder Aziatische mensen die sinds de uitbraak van het coronavirus het mikpunt zijn. Er is geen naam gepubliceerd. [1]",
+      "dateNote": "Gemeld op 12 maart 2020. De bron noemt de datum van het incident niet.",
+      "summary": "Een vrouw in de trein van Den Haag naar Delft kuchte toen een man zijn benen languit neerlegde, en kreeg te horen dat ‘jullie gele apen geen idee van hygiëne hebben’.",
+      "events": [
+        "In de trein van Den Haag naar Delft kuchte een vrouw toen een man zijn benen languit neerlegde. Ze kreeg te horen dat ‘jullie gele apen geen idee van hygiëne hebben’. [1]"
+      ],
+      "proceedings": "De bron vermeldt niet of er aangifte is gedaan. [1]",
+      "response": ""
+    },
+    "nl-maastricht-carnival-2020": {
+      "title": "Student in Maastricht door carnavalsmenigte uitgemaakt voor ‘corona’",
+      "place": "Maastricht, Limburg",
+      "setting": "Bij het passeren van een carnavalsmenigte",
+      "victims": "Een student met Aziatische wortels. Er is geen naam gepubliceerd. [1]",
+      "dateNote": "Gemeld op 12 maart 2020. Carnaval viel in 2020 van 22 tot en met 25 februari; de bron noemt de precieze datum niet.",
+      "summary": "Een student met Aziatische wortels werd bij het passeren van de carnavalsmenigte in Maastricht voor ‘corona’ uitgemaakt, waarna de meute in een collectief lachen uitbarstte.",
+      "events": [
+        "Bij het passeren van de carnavalsmenigte in Maastricht werd een student met Aziatische wortels voor ‘corona’ uitgemaakt. De meute barstte in lachen uit. [1]"
+      ],
+      "proceedings": "De bron meldt geen betrokkenheid van de politie. [1]",
+      "response": ""
+    }
+  },
+  "submit": {
+    "title": "Zaak aanmelden",
+    "description": "Meld een aanval op iemand van Aziatische afkomst in Nederland bij het archief.",
+    "intro": "Met dit formulier meldt u een incident dat in het archief ontbreekt, of deelt u nieuwsberichten en uitspraken. Een vrijwilliger toetst elke melding aan de werkwijze voordat er iets wordt gepubliceerd. Niets wat u stuurt verschijnt automatisch op de site.",
+    "privacy": "<strong>Lees dit eerst.</strong> Meldingen worden als openbaar issue op GitHub geplaatst. Vermeld geen woonadressen, telefoonnummers, namen van verdachten of iets waardoor minderjarigen herkenbaar zijn. Noem slachtoffers alleen zoals gepubliceerde bronnen hen noemen. Bent u zelf aangevallen en wilt u anoniem blijven? Doe dan aangifte bij de politie of meld het bij discriminatie.nl. U hoeft dit formulier niet te gebruiken.",
+    "f_date": "Datum van het incident",
+    "f_date_help": "Zo precies als u weet. Weet u alleen de maand, kies dan een willekeurige dag en vermeld dat hieronder.",
+    "f_country": "Land",
+    "country_LU": "Luxemburg",
+    "f_place": "Plaats",
+    "f_place_ph": "Stad of dorp, en de plek (straat, tram, winkel …)",
+    "f_type": "Soort incident",
+    "type_other": "Anders / weet ik niet",
+    "f_summary": "Wat er gebeurde",
+    "f_summary_help": "Een kort, feitelijk verslag: wat er gebeurde, in welke volgorde. Schrijf wat de bronnen zeggen, niet wat u denkt.",
+    "f_victims": "Wie werd slachtoffer",
+    "f_victims_help": "Hoe de bronnen het slachtoffer beschrijven: leeftijd, en afkomst alleen als een bron die vermeldt.",
+    "f_origin": "Leggen de bronnen een verband met de afkomst van het slachtoffer?",
+    "origin_yes": "Ja: scheldwoorden, uitspraken, of behandeld als discriminatie",
+    "origin_unknown": "Nee / onbekend",
+    "f_proceedings": "Politie en rechtspraak",
+    "f_proceedings_help": "Aanhoudingen, vervolging, uitspraken, voor zover bekend.",
+    "f_sources": "Bronnen",
+    "f_sources_help": "Links naar bronnen, één per regel: nieuwsberichten, uitspraken, verklaringen of berichten op sociale media.",
+    "f_consent": "Ik heb de werkwijze gelezen en mijn melding bevat geen adressen, namen van verdachten of herkenbare gegevens van minderjarigen.",
+    "btn_github": "Verder op GitHub",
+    "btn_copy": "Kopiëren als tekst",
+    "btn_email": "Versturen per e-mail",
+    "copied": "Gekopieerd. U kunt het in een e-mail of bericht plakken.",
+    "err_required": "Vul de datum, plaats, wat er gebeurde en ten minste één bron in, en vink de bevestiging aan.",
+    "after_h": "Wat gebeurt er daarna",
+    "after_p": "‘Verder op GitHub’ opent een vooraf ingevuld issue; om het te plaatsen heeft u een gratis GitHub-account nodig. Een vrijwilliger bekijkt de melding, stelt daar eventueel vragen en controleert de bronnen. Goedgekeurde meldingen worden conceptdossiers die worden geredigeerd en vertaald voordat ze verschijnen. Geen GitHub-account? Kopieer de tekst en stuur die naar de beheerders."
+  }
+}

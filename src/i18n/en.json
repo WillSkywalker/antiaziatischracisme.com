@@ -1,0 +1,340 @@
+{
+  "code": "en",
+  "htmlLang": "en",
+  "label": "English",
+  "ui": {
+    "site_name": "Archive of Anti-Asian Racism in the Netherlands",
+    "site_short": "Anti-Asian Racism NL",
+    "skip": "Skip to content",
+    "language": "Language",
+    "menu": "Menu",
+    "nav_cases": "Case files",
+    "nav_standards": "Standards & sources",
+    "nav_submit": "Submit a case",
+    "search_label": "Search case files",
+    "search_placeholder": "Search case files",
+    "latest": "Latest files",
+    "all_files": "All files",
+    "help_title": "Need help?",
+    "help_text": "In an emergency, call <strong>112</strong>. To report discrimination or a hate incident:",
+    "help_police": "Police (non-emergency)",
+    "help_antidiscrimination": "Anti-discrimination services",
+    "help_victims": "Victim support",
+    "footer": "An independent, volunteer-run archive. Case texts summarise published sources, which are linked in each file. Design: <a href='https://html5up.net'>HTML5 UP</a> (CC BY 3.0).",
+    "filter_search": "Search",
+    "filter_search_ph": "Name, place or keyword",
+    "filter_year": "Year",
+    "filter_type": "Type",
+    "all_years": "All years",
+    "all_types": "All types",
+    "showing": "Showing {shown} of {total} case files",
+    "clear": "Clear filters",
+    "no_match": "No case files match these filters.",
+    "source_one": "1 source",
+    "source_many": "{n} sources",
+    "date": "Date",
+    "place": "Place",
+    "setting": "Setting",
+    "victims": "Victim(s)",
+    "case_id": "Case ID",
+    "established": "What can be established",
+    "proceedings": "Police and court record",
+    "responses": "Responses",
+    "sources": "Sources",
+    "reviewed": "Sources last checked on {date}.",
+    "correction_prompt": "Something missing or wrong?",
+    "correction_link": "Suggest a correction",
+    "all_cases": "All case files",
+    "corroborated": "Corroborated",
+    "motive_not_established": "Court: no racist motive established",
+    "motive_notice": "<strong>Court: no racist motive established.</strong> The court found that Chen was stabbed “without any reason the court could understand”, and its verdict names no racist motive. A friend of the couple told FunX that the attackers had often harassed the family and made racist remarks since a dispute over coronavirus measures. Including this file makes no claim that the attack was racially motivated.",
+    "type_killing": "Killing",
+    "type_assault": "Assault and threats",
+    "type_intimidation-vandalism": "Intimidation and vandalism",
+    "country_NL": "Netherlands",
+    "country_BE": "Belgium",
+    "months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ],
+    "date_full": "{d} {month} {y}",
+    "date_month": "{month} {y}",
+    "fig_nl": "Case files in the Netherlands",
+    "fig_sources": "Sources cited",
+    "notfound_title": "Page not found",
+    "notfound_text": "This page does not exist. Case identifiers never change, so the link may be mistyped.",
+    "translation_note": "",
+    "type_stereotyping": "Verbal abuse and stereotyping",
+    "fig_be": "Case files in Belgium"
+  },
+  "index": {
+    "title": "Case files",
+    "description": "A sourced archive of racism against people of East and Southeast Asian origin in the Netherlands, from violence to stereotyping.",
+    "h1": "Anti-Asian racism in the Netherlands",
+    "subtitle": "Violence, threats and stereotyping, recorded with sources",
+    "intro": "This archive keeps one file per incident of racism against people of East or Southeast Asian origin, or people taken to be: from attacks, threats and killings to stereotyping by institutions. It centres on the Netherlands and also covers Belgium and Luxembourg. Each file sets out what published sources establish: who was affected, what happened, what police and courts did, and how people responded. Every statement is linked to its source.",
+    "btn_browse": "Browse case files",
+    "panels": [
+      {
+        "icon": "fa-pen",
+        "h": "Submit a case",
+        "p": "Know of an incident that is missing, or a court ruling that updates a file? Tell us, with sources.",
+        "link": "submit",
+        "btn": "Submit a case"
+      },
+      {
+        "icon": "fa-hands-helping",
+        "h": "Reported something?",
+        "p": "Discrimination can be reported at discriminatie.nl, with the police or by phone. The numbers are in the menu.",
+        "link": "help",
+        "btn": "Where to report"
+      }
+    ],
+    "cases_h": "Case files",
+    "about_h": "About this archive",
+    "why_h": "Why it exists",
+    "why_p": "Anti-Asian violence in the Netherlands is rarely counted on its own. Anti-discrimination services do not publish figures by origin, and cases fade from the news within days. This archive keeps them in one place, with their sources, so they can be cited, followed up and remembered.",
+    "not_h": "What it is not",
+    "not_p": "It is not a statistic. The files are incidents that reached the press or the courts. Most abuse is never reported, and an empty year does not mean nothing happened. Nothing here states that a person committed a crime unless a court has found so."
+  },
+  "standards": {
+    "title": "Standards & sources",
+    "description": "How cases are chosen, sourced and described, and how to submit one.",
+    "body": "<p>These rules decide what enters the archive and how it is described. They are adapted from the editorial standards of the <a href='https://cn-vsjfd6ga.penstairs.ai/editorial-standards.html' rel='noopener'>Archive of Violence Against Asians in America</a>.</p><h2 id='scope'>Scope</h2><p>The archive records incidents of racism against people of East or Southeast Asian origin, or people taken to be, in <strong>the Netherlands</strong>, and also in Belgium and Luxembourg.</p><h3 id='categories'>Categories</h3><ul><li><strong>Killing.</strong> Killings of people of Asian origin. A killing that drew a large community response may also be included when no court has established a racist motive. Such files are labelled <em>Court: no racist motive established</em> and make no claim that the attack was racially motivated.</li><li><strong>Assault and threats.</strong> Hitting, kicking, pushing, spitting, robbery and threats of violence aimed at a person.</li><li><strong>Intimidation and vandalism.</strong> Racist graffiti, damage to homes, shops or belongings, and intimidation aimed at a person or group.</li><li><strong>Verbal abuse and stereotyping.</strong> Slurs and insults aimed at a person, and stereotyping in material that media or institutions publish, broadcast or distribute, such as radio programmes or school books.</li></ul><h2 id='sources'>Sources</h2><ul><li>Preferred, in order: court rulings (<a href='https://uitspraken.rechtspraak.nl/' rel='noopener'>rechtspraak.nl</a>), statements by the Public Prosecution Service and the police, established news outlets, then social media and statements by victims, witnesses, families and community organisations.</li><li>Every sentence in a case file that states a fact carries a numbered reference to its source.</li></ul><h2 id='people'>People</h2><ul><li>Victims are named only as the sources name them, and only with a first name where that is all that was published. Pseudonyms used by the press are marked as such. Names are given in the Latin spelling the sources use and are never translated into other scripts.</li><li>Ethnicity or origin is never inferred from a name, photograph or accent. Files use only what sources state.</li><li>Suspects and convicted minors are not named. A file says someone committed a crime only when a court has found so. Before that, it reports arrests and charges as arrests and charges.</li><li>No home addresses, no images of minors, and no material from sealed or juvenile proceedings.</li></ul><h2 id='status'>Status and corrections</h2><ul><li>Each file shows the date its sources were last checked. Police and court outcomes are updated as they are published.</li><li>Corrections are made openly. The file’s history is in the public repository, and case identifiers never change or get reused.</li><li>Victims, relatives or their representatives can ask for a file to be changed, anonymised or removed.</li><li>The Dutch and English editions are the reference texts. Other language editions are translations; where they differ, the Dutch and English texts apply.</li></ul><h2 id='contribute'>Submit a case or correction</h2><p>The archive is maintained as a public repository on GitHub. Propose a case with the <a href='submit.html'>submission form</a>: give the date, place, what happened and links to published sources. You may write in any of the site’s languages.</p><ul class='actions'><li><a href='submit.html' class='button primary'>Propose a new case</a></li><li><a href='#contribute' data-repo-link='/issues/new?template=correction.md' class='button'>Suggest a correction</a></li></ul><p>If you were attacked yourself and do not want to post publicly, you do not have to use this site. Report to the police and to the services listed in the menu. They can support you and they keep their own records.</p>"
+  },
+  "cases": {
+    "nl-den-haag-houtwijk-2023": {
+      "title": "Cafetaria Houtwijk: owner You Wei Chen stabbed to death near his home",
+      "place": "Houtwijk, Loosduinen, The Hague",
+      "setting": "Street near the couple’s home, after a confrontation in a supermarket car park",
+      "victims": "You Wei Chen, 39, owner of Cafetaria Houtwijk, described by Hart van Nederland as Chinese. [4] His wife Xiao, 41, was seriously injured. [9]",
+      "dateNote": "",
+      "summary": "On the evening of 27 January 2023, You Wei Chen and his wife Xiao were attacked on their way home from their snack bar in Houtwijk. Chen was stabbed and died in hospital. A 15-year-old girl was convicted of manslaughter. The court found no understandable reason for the attack, and its motive was never established.",
+      "events": [
+        "Since 2019 the couple had run Cafetaria Houtwijk on the Gerrit van der Veenlaan. [7] The court found there had long been a disagreement between a group of young people and the couple. Reports trace it to the pandemic, including disputes over the corona access pass. [1][3][10]",
+        "At about 21:00 on Friday 27 January 2023, after closing, the couple had a verbal confrontation with two teenage girls in the car park behind a supermarket on the Hildo Kroplaan. About 160 metres further on, on the Dr. H.E. van Geldererf near their home, they were beaten and kicked. [1][7]",
+        "Chen was stabbed three times, in the chest and back, and died in hospital. Xiao was seriously injured. [2][9]",
+        "Three minors were arrested within hours: two girls aged 15 and 17 and a boy aged 17. [2]"
+      ],
+      "proceedings": "On 12 October 2023 the District Court of The Hague convicted the 15-year-old girl of manslaughter and public violence and sentenced her to 12 months’ youth detention plus a youth detention order with compulsory treatment (PIJ). The two 17-year-olds were acquitted of manslaughter but convicted of public violence. They received 10 and 6 months’ youth detention, both with a PIJ order. The three were held jointly liable for more than €96,000 in damages. [1][2] The court said Chen was stabbed “without any reason the court could understand”. The motive was not established. [1][3] FunX, citing a friend of the couple, reported that the attackers had often harassed the family and made racist remarks since a dispute over coronavirus measures, and that a racist motive did not emerge from the verdict. [11]",
+      "response": "Residents opened a condolence register in the Bokkefort community centre and laid white flowers, “the colour of mourning for the Chinese community”, as one resident put it. [4] On Friday 3 February 2023 hundreds walked in a silent march from Bokkefort to the snack bar, carrying white flowers and lanterns. Local politicians joined them. [5][6] Xiao faced financial hardship: she received a one-off €5,000 from the Violent Offences Compensation Fund and was advised to sell the business to qualify for welfare. The municipality said it would look into her situation. [8] A GoFundMe campaign started by two sisters, Femke and Petra, raised more than €109,000. [9] Cafetaria Houtwijk reopened on 24 January 2024, with Xiao running it alone. [10]"
+    },
+    "nl-tilburg-2020": {
+      "title": "Student attacked in a Tilburg lift after asking men to stop singing a “corona” song",
+      "place": "Tilburg, North Brabant",
+      "setting": "Lift of a student housing complex",
+      "victims": "Cindy (first name as published), 24, a Tilburg University student described in the sources as Dutch, of Chinese descent.",
+      "dateNote": "Reports published on 24 February 2020 place the attack on the preceding Saturday night, at about 23:30.",
+      "summary": "A 24-year-old Dutch student of Chinese descent asked a group of young men in the lift of her student flat to stop singing a Carnival song mocking Chinese people and the coronavirus. She was pushed, threatened with knives and left with a concussion and cuts.",
+      "events": [
+        "At about 23:30 on Saturday 22 February 2020, during Carnival, four or five young men entered the lift of the Intermezzo student housing complex in Tilburg. [2]",
+        "They were singing “Voorkomen is beter dan Chinezen”, the song broadcast by Radio 10 earlier that month. When she asked them to stop, they pushed her. [1][2][3]",
+        "According to Univers, the men pulled out knives and said they would eradicate the coronavirus. [2] She told RTL Nieuws, as quoted by NL Times, that she had a concussion and cuts to her chest and stomach. [1]",
+        "She said afterwards that she no longer felt safe at the complex. [2]"
+      ],
+      "proceedings": "Police confirmed that they had registered a report of assault and threats, started a neighbourhood investigation and looked for camera footage. No arrests, charges or verdicts had been reported in the sources reviewed. [1][2]",
+      "response": "Residents shared a call for witnesses in the complex’s Facebook group, and Univers reported “an outpouring of support”. The attack was widely cited in the debate on the Radio 10 song. [2]"
+    },
+    "nl-rotterdam-2020": {
+      "title": "Two women beaten and robbed of their phones in Rotterdam amid “coronavirus” taunts",
+      "place": "Rotterdam, South Holland",
+      "setting": "Street, near the Diergaardesingel",
+      "victims": "Two women of Chinese origin, given the pseudonyms Lisa and Shay by Hart van Nederland.",
+      "dateNote": "The source, published 10 February 2020, does not give the exact date.",
+      "summary": "A group of youths shouted “coronavirus” and made coughing sounds at two women of Chinese origin near the Diergaardesingel. When one filmed them, the group attacked: both women were hit and lost their phones. Police arrested several youths.",
+      "events": [
+        "In early February 2020, a group of youths near the Diergaardesingel in Rotterdam shouted “coronavirus” at two women of Chinese origin and made coughing sounds. [1]",
+        "When Shay filmed them, one demanded she delete the footage. Shay was pulled by the hair; Lisa was hit on the back of the head and on the jaw, and both lost their phones. Two women passing by intervened. [1]"
+      ],
+      "proceedings": "Police arrived quickly and arrested several youths. No charges or verdicts had been reported in the sources reviewed. [1]",
+      "response": "The assault was reported alongside the launch of the petition “Wij zijn geen virussen”. [1]"
+    },
+    "nl-wageningen-2020": {
+      "title": "Anti-Chinese graffiti and excrement left in a Wageningen student tower",
+      "place": "Wageningen, Gelderland",
+      "setting": "Student housing tower block, Bornsesteeg",
+      "victims": "Chinese students living in the building. No individual was named.",
+      "dateNote": "DutchNews (10 February 2020) dates the vandalism to the preceding weekend, 8–9 February.",
+      "summary": "Racist slogans including “Die Chinese” and “Chinese corona” were written in a Wageningen student tower block, excrement was smeared in a lift and a Chinese flag was torn from a student’s door. Police opened an investigation.",
+      "events": [
+        "Over the weekend of 8–9 February 2020, slogans including “Die Chinese” and “Chinese corona” were written in a student tower block on the Bornsesteeg. Excrement was left in a lift, urine on the floor, and a Chinese flag was torn from the door of a student’s room. [1][2]"
+      ],
+      "proceedings": "Police investigated and asked for tips. No suspects had been reported in the sources reviewed. [1]",
+      "response": "The mayor of Wageningen, Wageningen University & Research and the landlord Idealis published a joint statement condemning the messages. Hart van Nederland reported the incident alongside the launch of the petition “Wij zijn geen virussen”. [2]"
+    },
+    "be-brussels-fonsny-2020": {
+      "title": "Man punched on Avenue Fonsny in Brussels after being blamed for the coronavirus",
+      "place": "Saint-Gilles / Sint-Gillis, Brussels",
+      "setting": "Street, Avenue Fonsny near Brussels-Midi station",
+      "victims": "A 24-year-old man described by the Brussels prosecutor’s office and the press as being of (East) Asian origin. He has not been named.",
+      "dateNote": "Sources published on 11 March 2020 place the attack on the preceding Saturday evening.",
+      "summary": "Around 11 p.m. on a Saturday in early March 2020, a 22-year-old man verbally abused a 24-year-old of Asian origin near Brussels-Midi station, called him the cause of the coronavirus in Belgium and hit him in the face several times. The suspect was arrested and later released by an investigating judge.",
+      "events": [
+        "At about 11 p.m. on Saturday 7 March 2020, police were called to a fight on Avenue Fonsny, close to Brussels-Midi station. [1][2]",
+        "Witnesses said a 22-year-old man first verbally abused the victim, calling him the “cause” of the coronavirus, and then hit him in the face several times. The victim’s statement confirmed this and he identified the attacker. [1][2]",
+        "VRT reported that the assailant was brandishing a knife and that the victim had a broken bottle. [1]"
+      ],
+      "proceedings": "The 22-year-old was arrested, handed to the Brussels public prosecutor’s office and questioned by an investigating judge, who released him. No charge, trial or verdict had been reported in the sources reviewed. [1][2]",
+      "response": "The attack was reported alongside other coronavirus-related harassment of Asian Belgians in Brussels in the same weeks."
+    },
+    "be-brussels-schaerbeek-2020": {
+      "title": "Woman called “coronavirus”, threatened and spat on at a Brussels bus stop",
+      "place": "Schaerbeek / Schaarbeek, Brussels",
+      "setting": "Bus stop and city bus",
+      "victims": "A young woman of Chinese origin who has lived in Brussels all her life. She has not been named in the press.",
+      "dateNote": "La Libre dates the incident to the Sunday evening before its report of 4 March 2020.",
+      "summary": "A group of youths at a bus stop in Schaerbeek shouted “coronavirus” at a Chinese-Belgian woman, followed her onto the bus, threatened to hit her and take her phone, and spat on her. She filed a complaint for insult, discrimination and threats.",
+      "events": [
+        "On the evening of Sunday 1 March 2020, a group of about five teenagers at a bus stop called a woman of Chinese origin “coronavirus”. [1][2]",
+        "They followed her onto the bus and threatened to hit her and take her phone. As they got off, she was spat on. [1][2]",
+        "She told La Libre that a few days earlier her mother had been the target of a throat-cutting gesture because she is Asian. [1]"
+      ],
+      "proceedings": "She filed a complaint for discrimination, threats of violence and insults. The Brussels-North police zone said it would contact her to open an investigation. No outcome had been reported in the sources reviewed. [1][2]",
+      "response": "She published her account on Facebook, where it was widely shared. She told The Brussels Times: “The coronavirus is used as an excuse to attack segments of the population based on their origins.” [2]"
+    },
+    "nl-amsterdam-750-book-2025": {
+      "title": "Amsterdam 750 children’s book tells pupils that Chinese tourists block the cycle path",
+      "place": "Amsterdam, Noord-Holland",
+      "setting": "Board game “Amsterdam Duivenbord” in the children’s book “Mijn 750-jarige stad”, handed out to primary schools",
+      "victims": "No individual was targeted. Chinese and other Asian Amsterdammers said the passage hurt them. More than 30,000 primary school pupils received the book. [1][3]",
+      "dateNote": "Date of the first reports. The sources reviewed do not say when the book was handed out.",
+      "summary": "A free book for Amsterdam’s 750th anniversary, given to more than 30,000 primary school pupils, contained a board-game square reading “Ni Hao! Chinese tourists are blocking the cycle path.” Chinese-Dutch groups called it a racist stereotype. The publisher apologised, and Mayor Halsema called the text unfortunate and unpleasant.",
+      "events": [
+        "The book “Mijn 750-jarige stad”, made by publisher Pavlov with the city and schools and given to more than 30,000 primary school pupils, includes the board game “Amsterdam Duivenbord”, a version of the game of the goose. Square 42 reads: “Ni Hao! Chinese toeristen blokkeren het fietspad. Om ze te ontwijken ga je terug naar vakje 39.” (“Ni Hao! Chinese tourists are blocking the cycle path. To get around them, go back to square 39.”) [1][2]",
+        "On 31 May 2025 members of the Chinese community sent a letter to Mayor Femke Halsema asking how the passage came about, for a public apology and for a corrected reprint. Some linked the number 39 to a 2013 joke on Holland’s Got Talent (“Nummer 39 met rijst?”). The publisher called that an “extreme coincidence”. [1]",
+        "Hui-Hui Pan, founder of the Pan Asian Collective, called it “racism in a children’s version, distributed by the city itself”. Denk leader Sheher Khan put formal questions to the city executive. [2]",
+        "On 5 June 2025 members of the Chinese community demonstrated in front of the Stopera, Amsterdam’s city hall. Halsema spoke with some of them afterwards. [3]"
+      ],
+      "proceedings": "Not a criminal matter. No police or court involvement was reported. [1][2][3]",
+      "response": "Publisher Pavlov apologised. Partner Michiel Haans said that if they could turn it back, they would have written just “tourists”. Halsema called the text unfortunate and unpleasant and said a children’s book should make all children in Amsterdam feel welcome and safe, “and in this case that did not succeed”. A protester said they had received an apology, but not one that recognised the text as racist. [1][2][3]"
+    },
+    "nl-den-haag-bike-2020": {
+      "title": "Man on a scooter shouting “Chinese” tries to punch a Korean cyclist in The Hague",
+      "place": "Den Haag, Zuid-Holland",
+      "setting": "A quiet street on her way home from a dance class, after 10 p.m.",
+      "victims": "Jiye Seong-Yu, 29, a Korean interpreter living in The Hague. [1][2]",
+      "dateNote": "Reports published on 4 March 2020 say “Monday”, so most likely 2 March 2020.",
+      "summary": "Jiye Seong-Yu was cycling home alone after 10 p.m. when two men on a scooter shouted “Chinese” and the passenger tried to punch her. She swerved, nearly crashed, and the men drove off. She filed a police report online.",
+      "events": [
+        "Cycling home alone from a dance class after 10 p.m., on a street with no one else nearby, Jiye Seong-Yu was approached by two men on a scooter who shouted “Chinese”. [1][2][3]",
+        "The man on the back tried to punch her. She swerved and almost crashed. The men drove off. [1][2][3]",
+        "She told BuzzFeed News she wanted to start an organisation with Korean friends in the Netherlands to raise awareness of anti-Asian racism. [1][2]"
+      ],
+      "proceedings": "She filed a report online. Police told her they could do little unless many more people reported similar incidents. No arrests had been reported in the sources reviewed. [1][2]",
+      "response": "No official response to this incident was reported. BuzzFeed News reported it as part of a wave of attacks linked to the coronavirus on people of East Asian appearance in Europe. [1]"
+    },
+    "nl-zaandam-jagersplas-2020": {
+      "title": "16-year-old abused for his Asian origin and kicked in the head at the Jagersplas, Zaandam",
+      "place": "Zaandam, Noord-Holland",
+      "setting": "Jagersplas recreation lake, on a Sunday afternoon with friends",
+      "victims": "A 16-year-old boy whose parents were born in South Korea, identified only as Y. NH Nieuws used the pseudonym Yanii. [1][2]",
+      "summary": "On 21 June 2020 a 16-year-old with South Korean parents was playing cards with friends at the Jagersplas when a group of boys called him “kankerchino” and “coronachinees”. The group grew to about twenty, and he was kicked in the face. A 16-year-old was arrested. The prosecution found that this suspect had not shouted the slurs, and asked for 60 hours of community service for attempted serious assault.",
+      "events": [
+        "Y. was playing cards with friends at the Jagersplas when three boys he did not know called him “kankerchino” and his friend “kankervriend”. They came back with more boys, and later with about twenty, shouting “coronachinees”. [1][2]",
+        "He was told to say “sorry baas”. He refused and only said “sorry”. He was then kicked hard in the face. A 13-year-old filmed the kick, and the video was widely shared on social media. [1][4]",
+        "His mother told The Korea Herald that he had a bruise on his face and that “they clearly targeted him because he is Asian”. [3]"
+      ],
+      "proceedings": "Y. filed a police report with help from Asian Raisins. [2] On 4 July 2020 police arrested a 16-year-old from Zaandam on suspicion of attempted manslaughter. On 6 July the examining judge released him under conditions pending the investigation. The 13-year-old who filmed the kick was questioned. [4] At a closed juvenile hearing on 19 January 2021 the prosecution charged him with attempted serious assault and asked for 60 hours of community service. It said the boys who shouted the slurs were never identified and that the suspect had not made them, so in its view the kick had no racist aspect. The verdict was not found in the sources reviewed. [5]",
+      "response": "The South Korean embassy in the Netherlands asked the local police and the Dutch Ministry of Foreign Affairs to take appropriate action. [3] Asian Raisins called on victims of anti-Asian racism to report it to the police: “Er is nu een generatie die er genoeg van heeft.” (“There is now a generation that has had enough.”) [2]",
+      "note": "<strong>Prosecution: no racist aspect to the kick.</strong> The Public Prosecution Service concluded that the boy charged over the kick had not shouted the slurs, and the boys who did were never identified. The file is included because the sources record that Y. was abused for his Asian origin before he was kicked.",
+      "dateNote": ""
+    },
+    "nl-radio10-song-2020": {
+      "title": "Radio 10 broadcasts the song “Voorkomen is beter dan Chinezen”",
+      "place": "Netherlands, national radio",
+      "setting": "A late-night show on the national station Radio 10",
+      "victims": "No individual was targeted. 57 Chinese-Dutch organisations called the song discriminatory and inciting hatred. [1]",
+      "dateNote": "Date given by the Public Prosecution Service. One report says the song was broadcast on a Friday.",
+      "summary": "On 6 February 2020 a Radio 10 DJ broadcast a carnival song, sung by a fictional character he plays, titled “Voorkomen is beter dan Chinezen” (“Prevention is better than Chinese”, a play on “prevention is better than cure”). The DJ and the station apologised. Five people filed criminal complaints. The prosecution decided not to prosecute, calling the song satire, and in March 2021 the Amsterdam Court of Appeal ruled that the DJ would not be prosecuted.",
+      "events": [
+        "On 6 February 2020 the song was broadcast on Radio 10. It is sung by “Rotterdamse Toon”, a fictional character of the DJ who comments satirically on the news. The lyrics include “stink-Chinezen”, “Vreet geen Chinees, dan heb je niets te vrezen, want voorkomen is beter dan Chinezen”. [1][5]",
+        "The DJ apologised the next day. Radio 10 apologised to community representatives and took the videos of the song off its website. [1]",
+        "In a joint statement, 57 Chinese-Dutch organisations called the song discriminatory and inciting hatred. Meldpunt Discriminatie Regio Amsterdam called it “smakeloos” (tasteless). The song prompted the petition “Wij zijn geen virussen” (“We are not viruses”), which gathered some 50,000 signatures within days. [1][2][3]"
+      ],
+      "proceedings": "Five people filed criminal complaints against the DJ and Radio 10, and the police and anti-discrimination services received many hundreds of reports. [4][5] On 4 June 2020 the Public Prosecution Service decided not to prosecute. It found that the song should be understood as satire, fitted within the context of artistic expression and was “niet onnodig grievend” (not needlessly offensive), and it took the DJ’s apologies into account. [5] The decision was challenged at the Amsterdam Court of Appeal, which ruled in March 2021 that the DJ would not be prosecuted for group insult or incitement to discrimination. [6]",
+      "response": "The DJ also spoke with members of the Chinese community. The Public Prosecution Service said it realised the song had had a great impact on the Chinese community. [5]"
+    },
+    "nl-amsterdam-bike-2020": {
+      "title": "Young woman pushed off her bike in Amsterdam and told “all Chinese have corona”",
+      "place": "Amsterdam, Noord-Holland",
+      "setting": "While cycling",
+      "victims": "A young woman, described as Chinese. No name was published. [1]",
+      "dateNote": "Reported on 12 March 2020. The source does not give the date of the incident.",
+      "summary": "Nederlands Dagblad reported that a young woman in Amsterdam was pushed off her bicycle because she is Chinese, and told that “alle Chinezen corona hebben” (all Chinese have corona). No further details were published.",
+      "events": [
+        "A young woman in Amsterdam was pushed off her bicycle because she is Chinese and was told that “alle Chinezen corona hebben”. [1]"
+      ],
+      "proceedings": "The source does not say whether the police were involved. [1]",
+      "response": ""
+    },
+    "nl-den-haag-delft-train-2020": {
+      "title": "Woman on the train from The Hague to Delft told “you yellow monkeys have no idea of hygiene”",
+      "place": "Den Haag – Delft, Zuid-Holland",
+      "setting": "On the train between The Hague and Delft",
+      "victims": "A woman, included by the source among Asian people targeted since the outbreak of the coronavirus. No name was published. [1]",
+      "dateNote": "Reported on 12 March 2020. The source does not give the date of the incident.",
+      "summary": "A woman on the train from The Hague to Delft coughed when a man stretched his legs out, and was told that “jullie gele apen geen idee van hygiëne hebben” (you yellow monkeys have no idea of hygiene).",
+      "events": [
+        "On the train from The Hague to Delft, a woman coughed when a man stretched his legs out. She was told that “jullie gele apen geen idee van hygiëne hebben”. [1]"
+      ],
+      "proceedings": "The source does not say whether a report was filed. [1]",
+      "response": ""
+    },
+    "nl-maastricht-carnival-2020": {
+      "title": "Student called “corona” by a carnival crowd in Maastricht",
+      "place": "Maastricht, Limburg",
+      "setting": "Passing a carnival crowd",
+      "victims": "A student with Asian roots. No name was published. [1]",
+      "dateNote": "Reported on 12 March 2020. Carnival in 2020 ran from 22 to 25 February; the source does not give the exact date.",
+      "summary": "A student with Asian roots was called “corona” while passing a carnival crowd in Maastricht, after which the crowd burst out laughing.",
+      "events": [
+        "While passing a carnival crowd in Maastricht, a student with Asian roots was called “corona”. The crowd burst out laughing. [1]"
+      ],
+      "proceedings": "The source does not report police involvement. [1]",
+      "response": ""
+    }
+  },
+  "submit": {
+    "title": "Submit a case",
+    "description": "Tell the archive about an attack on a person of Asian origin in the Netherlands.",
+    "intro": "Use this form to tell us about an incident that is missing from the archive, or to share news reports and court rulings. A volunteer checks every submission against the standards before anything is published. Nothing you send appears on the site automatically.",
+    "privacy": "<strong>Please read before you write.</strong> Submissions are posted as a public issue on GitHub. Do not include home addresses, phone numbers, the names of suspects, or anything about minors that could identify them. Name victims only as published sources name them. If you were attacked yourself and want to stay private, please report to the police or to discriminatie.nl instead. You do not have to use this form.",
+    "f_date": "Date of the incident",
+    "f_date_help": "As exact as you know. If you only know the month, pick any day and say so below.",
+    "f_country": "Country",
+    "country_LU": "Luxembourg",
+    "f_place": "Place",
+    "f_place_ph": "City or town, and the setting (street, tram, shop …)",
+    "f_type": "What kind of incident",
+    "type_other": "Other / not sure",
+    "f_summary": "What happened",
+    "f_summary_help": "A short, factual account: what happened, in what order. Say what the sources say, not what you think.",
+    "f_victims": "Who was harmed",
+    "f_victims_help": "How the sources describe the victim(s): age, and origin only if a source states it.",
+    "f_origin": "Do the sources link the incident to the victim’s origin?",
+    "origin_yes": "Yes: slurs, statements, or treated as discrimination",
+    "origin_unknown": "No / not known",
+    "f_proceedings": "Police and court",
+    "f_proceedings_help": "Arrests, charges, rulings, if known.",
+    "f_sources": "Sources",
+    "f_sources_help": "Links to sources, one per line: news reports, court rulings, statements or social media posts.",
+    "f_consent": "I have read the standards and my submission contains no addresses, suspects’ names or identifying details of minors.",
+    "btn_github": "Continue on GitHub",
+    "btn_copy": "Copy as text",
+    "btn_email": "Send by email",
+    "copied": "Copied. You can paste it into an email or message.",
+    "err_required": "Please fill in the date, place, what happened, at least one source, and tick the confirmation.",
+    "after_h": "What happens next",
+    "after_p": "Continuing on GitHub opens a pre-filled issue; you need a free GitHub account to post it. A volunteer reviews it, may ask questions there, and checks the sources. Approved submissions become draft case files that are edited and translated before they are published. Without a GitHub account, copy the text and send it to the maintainers."
+  }
+}
