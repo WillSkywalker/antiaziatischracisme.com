@@ -54,6 +54,52 @@
     ]
   },
   {
+    "id": "nl-powned-de-wild-2026",
+    "date": "2026-02-23",
+    "country": "NL",
+    "type": "stereotyping",
+    "motive": "origin-link",
+    "reviewed": "2026-12-12",
+    "sources": [
+      {
+        "name": "Shownieuws · Ruud de Wild opnieuw in opspraak: klacht ingediend bij NPO · 26-02-2026",
+        "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/ruud-de-wild-opnieuw-in-opspraak-klacht-ingediend-bij-npo"
+      },
+      {
+        "name": "Radiotrefpunt · Documentairemaker Julie Ng dient klacht in na gesprek in De Wild in de Middag · 27-02-2026",
+        "url": "https://www.radiotrefpunt.nl/entry/9701-documentairemaker-julie-ng-dient-klacht-in-na-gesprek-in-de-wild-in-de-middag/"
+      },
+      {
+        "name": "Shownieuws · Lauren Verster door het stof na ‘racisme’-rel rond interview documaker Julie Ng · 27-02-2026",
+        "url": "https://www.shownieuws.nl/entertainment/bners/artikelen/lauren-verster-reageert-op-blunder-rondom-racisme-rel"
+      },
+      {
+        "name": "Nieuws.nl (ANP) · Ruud de Wild lag wakker van beschuldiging racisme · 27-02-2026",
+        "url": "https://nieuws.nl/entertainment/ruud-de-wild-lag-wakker-van-beschuldiging-racisme"
+      },
+      {
+        "name": "Nieuws.nl (ANP) · PowNed beschouwt rel rond interview Julie Ng als afgedaan · 27-02-2026",
+        "url": "https://nieuws.nl/entertainment/powned-beschouwt-rel-rond-interview-julie-ng-als-afgedaan"
+      },
+      {
+        "name": "Nieuws.nl (ANP) · Makers documentaire willen excuses De Wild en gesprek NPO · 18-03-2026",
+        "url": "https://nieuws.nl/entertainment/makers-documentaire-willen-excuses-de-wild-en-gesprek-npo"
+      },
+      {
+        "name": "Nieuws.nl (ANP) · PowNed-baas Weesie sluit excuses van dj’s aan documakers uit · 19-03-2026",
+        "url": "https://nieuws.nl/entertainment/powned-baas-weesie-sluit-excuses-van-djs-aan-documakers-uit"
+      },
+      {
+        "name": "Nieuws.nl (ANP) · Ombudsman: platte vooroordelen De Wild slordig en te betreuren · 21-03-2026",
+        "url": "https://nieuws.nl/entertainment/ombudsman-platte-vooroordelen-de-wild-slordig-en-te-betreuren"
+      },
+      {
+        "name": "Nieuws.nl (ANP) · Makers documentaire blijven achter klacht tegen De Wild staan · 24-03-2026",
+        "url": "https://nieuws.nl/entertainment/makers-documentaire-blijven-achter-klacht-tegen-de-wild-staan"
+      }
+    ]
+  },
+  {
     "id": "nl-tilburg-2020",
     "date": "2020-02-22",
     "country": "NL",
