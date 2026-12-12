@@ -121,8 +121,8 @@ def layout(t, prefix, page_path, title, description, body, active):
     alternates = "\n".join(
         '\t\t<link rel="alternate" hreflang="%s" href="%s/%s%s" />' % (c, base, d, "" if page_path == "index.html" else page_path) for c, d in LANGS)
     languages = "".join(
-        '<li><a href="%s%s%s" lang="%s" hreflang="%s"%s>%s</a></li>' % (
-            prefix, d, page_path, c, c, ' aria-current="true"' if c == code else "", esc(I18N[c]["label"]))
+        '<li><a href="%s" lang="%s" hreflang="%s"%s>%s</a></li>' % (
+            (prefix + d + ("" if page_path == "index.html" else page_path)) or "./", c, c, ' aria-current="true"' if c == code else "", esc(I18N[c]["label"]))
         for c, d in LANGS)
 
     latest = "".join(
@@ -244,7 +244,15 @@ def layout(t, prefix, page_path, title, description, body, active):
         footer=ui("footer"), repo=esc(CONFIG.get("repo", "")), email=esc(CONFIG.get("email", "")), **og)
 
 
+def clean_urls(html):
+    """Link to folders, not to index.html: "../index.html#cases" becomes "../#cases", "index.html" becomes "./"."""
+    return re.sub(r'(href|action)="((?:\.\./)*(?:[a-z-]+/)?)index\.html',
+                  lambda m: '%s="%s' % (m.group(1), m.group(2) or "./"), html)
+
+
 def write(path, content):
+    if path.endswith(".html"):
+        content = clean_urls(content)
     full = os.path.join(ROOT, path)
     os.makedirs(os.path.dirname(full), exist_ok=True)
     with open(full, "w", encoding="utf-8") as f:
