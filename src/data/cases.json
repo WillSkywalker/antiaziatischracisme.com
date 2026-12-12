@@ -182,6 +182,28 @@
     ]
   },
   {
+    "id": "nl-den-bosch-2020",
+    "date": "2020-06",
+    "country": "NL",
+    "type": "intimidation-vandalism",
+    "motive": "origin-link",
+    "reviewed": "2026-12-12",
+    "sources": [
+      {
+        "name": "Dtv Nieuws · In Den Bosch woonachtige Chinese vrouw en kind gediscrimineerd na corona · 08-2020",
+        "url": "https://dtvnieuws.nl/nieuws/artikel/in-den-bosch-woonachtige-chinese-vrouw-en-kind-gediscrimineerd-na-corona"
+      },
+      {
+        "name": "Dtv Nieuws Den Bosch (Facebook, video) · Chinese vrouw en kind gediscrimineerd: ‘Speak Dutch, or go back to your country’",
+        "url": "https://www.facebook.com/dtvdenbosch/videos/chinese-vrouw-en-kind-gediscrimineerd-speak-dutch-or-go-back-to-your-country/291934428585719/"
+      },
+      {
+        "name": "AsiaNL-Alert (YouTube, video) · Racisme: Chinese vrouw en kind gediscrimineerd: ‘Speak Dutch, or go back to your country’",
+        "url": "https://www.youtube.com/watch?v=FW9dbVgAxhQ"
+      }
+    ]
+  },
+  {
     "id": "nl-radio10-song-2020",
     "date": "2020-02-06",
     "country": "NL",
