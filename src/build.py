@@ -40,6 +40,7 @@ def load(path):
 
 CASES = sorted(load("data/cases.json"), key=lambda c: c["date"], reverse=True)
 CONFIG = load("config.json")
+OG_LOCALE = {"nl": "nl_NL", "en": "en_GB", "zh-Hans": "zh_CN", "zh-Hant": "zh_TW", "ja": "ja_JP", "ko": "ko_KR", "vi": "vi_VN"}
 I18N = {code: load("i18n/%s.json" % code) for code, _ in LANGS}
 
 
@@ -104,6 +105,11 @@ def layout(t, prefix, page_path, title, description, body, active):
     ui = t.ui
     site = ui("site_name")
     full_title = title + " · " + site if title else site
+    base = CONFIG.get("site_url", "").rstrip("/")
+    url = "%s/%s%s" % (base, lang_dir, "" if page_path == "index.html" else page_path)
+    og = dict(url=esc(url), site_esc=esc(site), og_title=esc(title or site),
+              og_type="article" if page_path.startswith("cases/") else "website",
+              og_locale=OG_LOCALE[code])
 
     nav = [("index.html#cases", ui("nav_cases")),
            ("standards.html", ui("nav_standards")), ("submit.html", ui("nav_submit"))]
@@ -113,7 +119,7 @@ def layout(t, prefix, page_path, title, description, body, active):
         for h, label in nav)
 
     alternates = "\n".join(
-        '\t\t<link rel="alternate" hreflang="%s" href="%s%s%s" />' % (c, prefix, d, page_path) for c, d in LANGS)
+        '\t\t<link rel="alternate" hreflang="%s" href="%s/%s%s" />' % (c, base, d, "" if page_path == "index.html" else page_path) for c, d in LANGS)
     languages = "".join(
         '<li><a href="%s%s%s" lang="%s" hreflang="%s"%s>%s</a></li>' % (
             prefix, d, page_path, c, c, ' aria-current="true"' if c == code else "", esc(I18N[c]["label"]))
@@ -138,9 +144,13 @@ def layout(t, prefix, page_path, title, description, body, active):
 		<title>{full_title}</title>
 		<meta name="viewport" content="width=device-width, initial-scale=1" />
 		<meta name="description" content="{description}" />
-		<meta property="og:title" content="{full_title}" />
+		<link rel="canonical" href="{url}" />
+		<meta property="og:site_name" content="{site_esc}" />
+		<meta property="og:title" content="{og_title}" />
 		<meta property="og:description" content="{description}" />
-		<meta property="og:type" content="website" />
+		<meta property="og:type" content="{og_type}" />
+		<meta property="og:url" content="{url}" />
+		<meta property="og:locale" content="{og_locale}" />
 {alternates}
 		<link rel="icon" href="data:," />
 		<link rel="stylesheet" href="{prefix}assets/css/main.css" />
@@ -231,7 +241,7 @@ def layout(t, prefix, page_path, title, description, body, active):
         latest_label=esc(ui("latest")), latest=latest, all_files=esc(ui("all_files")),
         help_title=esc(ui("help_title")), help_text=ui("help_text"), help_police=esc(ui("help_police")),
         help_antidiscrimination=esc(ui("help_antidiscrimination")), help_victims=esc(ui("help_victims")),
-        footer=ui("footer"), repo=esc(CONFIG.get("repo", "")), email=esc(CONFIG.get("email", "")))
+        footer=ui("footer"), repo=esc(CONFIG.get("repo", "")), email=esc(CONFIG.get("email", "")), **og)
 
 
 def write(path, content):
